@@ -43,8 +43,8 @@ export const goals: Goal[] = [
   {
     title: { en: 'End-of-studies internship, from April 2027', fr: "Stage de fin d'études, à partir d'avril 2027" },
     description: {
-      en: 'Six months in a research lab or an industrial research team, in France or abroad, ideally on vision, 3D data or multimodal models.',
-      fr: "Six mois dans un laboratoire ou une équipe de recherche industrielle, en France ou à l'étranger, idéalement sur la vision, les données 3D ou les modèles multimodaux.",
+      en: 'Six months in a research lab or an industrial research team, in France or abroad, ideally on multimodal models (VLMs, VLAs), LLM post-training, vision or 3D data.',
+      fr: "Six mois dans un laboratoire ou une équipe de recherche industrielle, en France ou à l'étranger, idéalement sur les modèles multimodaux (VLM, VLA), le post-entraînement des LLM, la vision ou les données 3D.",
     },
   },
   {

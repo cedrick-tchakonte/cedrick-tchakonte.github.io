@@ -46,12 +46,12 @@ export const researchInterests: ResearchInterest[] = [
   },
   {
     title: {
-      en: 'Large Language Models for Specialized Domains',
-      fr: 'Grands modèles de langage spécialisés',
+      en: 'LLM post-training and specialized domains',
+      fr: 'Post-entraînement des LLM et domaines spécialisés',
     },
     description: {
-      en: 'RAG and efficient fine-tuning.',
-      fr: 'RAG et fine-tuning efficace.',
+      en: 'What happens after pre-training: supervised fine-tuning, preference learning and reinforcement learning (RLHF, DPO), efficient adaptation (LoRA/QLoRA), and how to make a model reliable in a field with little data.',
+      fr: "Ce qui se passe après le pré-entraînement : fine-tuning supervisé, apprentissage par préférences et par renforcement (RLHF, DPO), adaptation légère (LoRA/QLoRA), et comment rendre un modèle fiable dans un domaine où il y a peu de données.",
     },
     basis: {
       en: 'RagLogic, STMicroelectronics, Language Modeling course',

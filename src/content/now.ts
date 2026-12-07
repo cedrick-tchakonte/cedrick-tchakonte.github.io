@@ -17,8 +17,8 @@ export const now: NowItem[] = [
   {
     label: { en: 'Next', fr: 'Ensuite' },
     text: {
-      en: 'A six-month end-of-studies internship from April 2027, in a research team, ideally on multimodal models (VLMs, VLAs), vision or 3D data.',
-      fr: "Un stage de fin d'études de six mois à partir d'avril 2027, dans une équipe de recherche, idéalement sur les modèles multimodaux (VLM, VLA), la vision ou les données 3D.",
+      en: 'A six-month end-of-studies internship from April 2027, in a research team, ideally on multimodal models (VLMs, VLAs), LLM post-training, vision or 3D data.',
+      fr: "Un stage de fin d'études de six mois à partir d'avril 2027, dans une équipe de recherche, idéalement sur les modèles multimodaux (VLM, VLA), le post-entraînement des LLM, la vision ou les données 3D.",
     },
   },
   {
