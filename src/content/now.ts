@@ -15,17 +15,17 @@ export const now: NowItem[] = [
     },
   },
   {
-    label: { en: 'At work', fr: 'En entreprise' },
+    label: { en: 'Next', fr: 'Ensuite' },
     text: {
-      en: "At RagLogic, through ENSTA's Junior Enterprise, I build the AI side of a Graph RAG system that reads financial regulation and links its obligations together.",
-      fr: "Chez RagLogic, via la Junior-Entreprise de l'ENSTA, je construis la partie IA d'un système de Graph RAG qui lit des textes de réglementation financière et relie leurs obligations entre elles.",
+      en: 'A six-month end-of-studies internship from April 2027, in a research team, ideally on vision, 3D data or multimodal models.',
+      fr: "Un stage de fin d'études de six mois à partir d'avril 2027, dans une équipe de recherche, idéalement sur la vision, les données 3D ou les modèles multimodaux.",
     },
   },
   {
     label: { en: 'Before', fr: 'Avant' },
     text: {
-      en: 'At Stellantis I trained 3D models that predict pedestrian-protection criteria from vehicle scans, to cut down on simulations and crash tests. Earlier, I worked on language models at STMicroelectronics and Objectware.',
-      fr: "Chez Stellantis, j'ai entraîné des modèles 3D qui prédisent des critères de protection des piétons à partir de scans de véhicules, pour limiter les simulations et les essais de choc. Avant cela, j'ai travaillé sur les modèles de langage chez STMicroelectronics et Objectware.",
+      en: 'At Stellantis I trained 3D models that predict pedestrian-protection criteria from vehicle scans, to cut down on simulations and crash tests. I also worked on language models at STMicroelectronics, Objectware and, until November 2026, RagLogic.',
+      fr: "Chez Stellantis, j'ai entraîné des modèles 3D qui prédisent des critères de protection des piétons à partir de scans de véhicules, pour limiter les simulations et les essais de choc. J'ai aussi travaillé sur les modèles de langage chez STMicroelectronics, Objectware et, jusqu'en novembre 2026, RagLogic.",
     },
   },
 ]

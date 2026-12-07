@@ -17,8 +17,8 @@ export const mobilityData: MobilityLocation[] = [
       country: 'France',
       image: '/images/paris.jpg',
       description: {
-        en: 'Based in the Paris region since 2024 for my engineering studies at ENSTA Paris, and currently a Junior AI Engineer at RagLogic (Station F).',
-        fr: "Basé en région parisienne depuis 2024 pour mes études d'ingénieur à l'ENSTA Paris, et actuellement ingénieur IA junior chez RagLogic (Station F).",
+        en: 'In the Paris region since 2024 for my studies at ENSTA Paris. I also worked at RagLogic, at Station F, until November 2026.',
+        fr: "En région parisienne depuis 2024 pour mes études à l'ENSTA Paris. J'ai aussi travaillé chez RagLogic, à Station F, jusqu'en novembre 2026.",
       },
       startDate: '2024',
       endDate: { en: 'Present', fr: 'Présent' },

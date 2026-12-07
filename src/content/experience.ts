@@ -45,15 +45,15 @@ export const experiences: ExperienceItem[] = [
       en: 'RagLogic (with TAEP, Junior Enterprise of ENSTA)',
       fr: "RagLogic (avec TAEP, Junior-Entreprise de l'ENSTA)",
     },
-    date: { en: 'Nov 2025 - Present', fr: 'Nov. 2025 - Présent' },
+    date: { en: 'Nov 2025 - Nov 2026', fr: 'Nov. 2025 - Nov. 2026' },
     description: {
       en: [
-        'I work on the AI side of an assistant for financial regulation, which uses LLMs to extract entities and relations from the texts and build a knowledge graph.',
+        'I worked on the AI side of an assistant for financial regulation, which uses LLMs to extract entities and relations from the texts and build a knowledge graph.',
         'Hybrid retrieval that combines vector search and graph traversal, more relevant than standard RAG on these texts.',
         'Fine-tuning of small language models with LoRA and QLoRA to keep compute costs down.',
       ],
       fr: [
-        "Je m'occupe de la partie IA d'un assistant d'analyse de la réglementation financière, qui extrait par LLM les entités et les relations des textes pour en faire un graphe de connaissances.",
+        "Je me suis occupé de la partie IA d'un assistant d'analyse de la réglementation financière, qui extrait par LLM les entités et les relations des textes pour en faire un graphe de connaissances.",
         "Recherche hybride qui combine recherche vectorielle et parcours du graphe, plus pertinente qu'un RAG classique sur ces textes.",
         'Fine-tuning de petits modèles de langage avec LoRA et QLoRA pour limiter le coût de calcul.',
       ],
