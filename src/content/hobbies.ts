@@ -44,8 +44,8 @@ export const hobbies: Hobby[] = [
   {
     name: { en: 'Reading', fr: 'Lecture' },
     description: {
-      en: 'Science fiction, technical books, and papers.',
-      fr: 'De la science-fiction, des livres techniques et des articles.',
+      en: 'Novels and literature, science fiction, and also technical books and papers.',
+      fr: 'Des romans et de la littérature, de la science-fiction, et aussi des livres techniques et des articles.',
     },
   },
   {

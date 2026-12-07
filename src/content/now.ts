@@ -10,8 +10,8 @@ export const now: NowItem[] = [
   {
     label: { en: 'At school', fr: "À l'école" },
     text: {
-      en: "Final year at ENSTA Paris on the AI track, plus master's courses at IP Paris and in the MVA, mostly deep learning, language modeling and 3D point clouds.",
-      fr: "Dernière année à l'ENSTA Paris en parcours IA, avec des cours de master à l'IP Paris et au MVA, surtout en apprentissage profond, en modélisation du langage et sur les nuages de points 3D.",
+      en: "Final year at ENSTA Paris on the AI track, plus master's courses at IP Paris, mostly deep learning, language modeling and 3D point clouds.",
+      fr: "Dernière année à l'ENSTA Paris en parcours IA, avec des cours de master à l'IP Paris, surtout en apprentissage profond, en modélisation du langage et sur les nuages de points 3D.",
     },
   },
   {

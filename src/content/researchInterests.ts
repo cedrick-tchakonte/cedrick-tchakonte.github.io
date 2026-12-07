@@ -40,8 +40,8 @@ export const researchInterests: ResearchInterest[] = [
       fr: 'Apprendre à partir de scans 3D, maillages et images.',
     },
     basis: {
-      en: 'Stellantis, Point Clouds and 3D Modeling (MVA)',
-      fr: 'Stellantis, Nuages de points et modélisation 3D (MVA)',
+      en: 'Stellantis, Point Clouds and 3D Modeling course',
+      fr: 'Stellantis, cours Nuages de points et modélisation 3D',
     },
   },
   {

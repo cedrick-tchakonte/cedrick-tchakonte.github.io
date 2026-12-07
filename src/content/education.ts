@@ -24,19 +24,15 @@ export const educationBackground: EducationBackground[] = [
     startDate: { en: 'September 2026', fr: 'Septembre 2026' },
     endDate: { en: 'December 2027', fr: 'Décembre 2027' },
     description: {
-      en: "Pursued alongside my final year at ENSTA Paris, with graduate courses from IP Paris's Data Science and Data & AI masters and the MVA master (ENS Paris-Saclay).",
-      fr: "Suivi en parallèle de ma dernière année à l'ENSTA Paris, avec des cours des masters Data Science et Data & IA de l'IP Paris et du master MVA (ENS Paris-Saclay).",
+      en: "Taken alongside my final year at ENSTA Paris. The full list is on the courses page.",
+      fr: "Suivi en parallèle de ma dernière année à l'ENSTA Paris. La liste complète est sur la page des cours.",
     },
     highlights: {
       en: [
-        'M2 Data Science (École Polytechnique): Convex Analysis and Optimization Theory',
-        'M2 Data & AI (IP Paris): Kernel Machines, Deep Learning, Language Modeling',
-        'MVA (ENS Paris-Saclay): Point Clouds and 3D Modeling',
+        'Convex Analysis and Optimization Theory, Kernel Machines, Natural Language Processing and LLMs, Point Clouds and 3D Modeling',
       ],
       fr: [
-        "M2 Data Science (École polytechnique) : Analyse convexe et théorie de l'optimisation",
-        'M2 Data & IA (IP Paris) : Méthodes à noyaux, Deep Learning, Language Modeling',
-        'MVA (ENS Paris-Saclay) : Nuages de points et modélisation 3D',
+        "Analyse convexe et théorie de l'optimisation, Kernel Machines, NLP et LLM, Nuages de points et modélisation 3D",
       ],
     },
   },

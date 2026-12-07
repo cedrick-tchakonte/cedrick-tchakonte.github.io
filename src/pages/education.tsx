@@ -23,8 +23,8 @@ export default function Education() {
       <SimpleLayout
         title={t({ en: 'Education', fr: 'Formation' })}
         intro={t({
-          en: 'An engineering degree at ENSTA Paris, taken alongside graduate courses at IP Paris and in the MVA. Both end in December 2027.',
-          fr: "Un diplôme d'ingénieur à l'ENSTA Paris, suivi en parallèle de cours de master à l'IP Paris et au MVA. Les deux se terminent en décembre 2027.",
+          en: "An engineering degree at ENSTA Paris, taken alongside master's courses at IP Paris. Both end in December 2027.",
+          fr: "Un diplôme d'ingénieur à l'ENSTA Paris, suivi en parallèle de cours de master à l'IP Paris. Les deux se terminent en décembre 2027.",
         })}
       >
         <ul role="list" className="space-y-6">
