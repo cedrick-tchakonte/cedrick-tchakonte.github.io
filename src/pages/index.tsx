@@ -7,7 +7,7 @@ import LogoStrip from '@/components/LogoStrip'
 import NowSection from '@/components/NowSection'
 import CallToAction from '@/components/CallToAction'
 import siteMetadata from '@/data/siteMetadata'
-import { GitHubIcon, LinkedInIcon, MailIcon } from '@/components/SocialIcons'
+import { DocumentIcon, GitHubIcon, LinkedInIcon, MailIcon } from '@/components/SocialIcons'
 import { useT } from '@/i18n'
 import { fadeUp, stagger } from '@/lib/motion'
 import avatarImage from '@/images/avatar.jpg'
@@ -62,6 +62,10 @@ const Home = () => {
               variants={fadeUp}
               className="mt-8 flex flex-wrap gap-x-6 gap-y-2 font-display text-sm font-medium text-primaryText-700 dark:text-primaryText-300"
             >
+              <a className={textLink} href={t(siteMetadata.cv)} target="_blank" rel="noopener">
+                <DocumentIcon className={iconClass} />
+                {t({ en: 'My CV (PDF)', fr: 'Mon CV (PDF)' })}
+              </a>
               <a className={textLink} href={`mailto:${siteMetadata.email}`}>
                 <MailIcon className={iconClass} />
                 {siteMetadata.email}

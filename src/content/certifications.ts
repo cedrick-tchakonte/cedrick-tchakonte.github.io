@@ -18,6 +18,7 @@ export const certifications: Certification[] = [
       en: 'How to pitch my research clearly to different audiences, present and answer questions at scientific events, and handle interviews with journalists. Passed with 100%.',
       fr: "Présenter clairement ma recherche à différents publics, intervenir et répondre aux questions lors d'événements scientifiques, et préparer une interview avec des journalistes. Obtenu avec 100 %.",
     },
+    logo: '/images/imt.png',
   },
   {
     name: 'Machine Learning Specialization',

@@ -2,6 +2,8 @@ import type { IconType } from 'react-icons'
 import { FaJava } from 'react-icons/fa'
 import {
   SiC,
+  SiJavascript,
+  SiTypescript,
   SiCplusplus,
   SiDocker,
   SiGit,
@@ -44,6 +46,8 @@ export const skillIcons: Record<string, IconType> = {
   C: SiC,
   'C++': SiCplusplus,
   Java: FaJava,
+  JavaScript: SiJavascript,
+  TypeScript: SiTypescript,
   R: SiR,
   Bash: SiGnubash,
   Git: SiGit,
@@ -80,24 +84,24 @@ export const skills: SkillCategory[] = [
   {
     category: { en: 'Modeling', fr: 'Modélisation' },
     items: {
-      en: ['surrogate models', 'transfer learning', 'model evaluation and benchmarking'],
-      fr: ['modèles de substitution', 'transfer learning', 'évaluation et comparaison de modèles'],
+      en: ['surrogate models', 'transfer learning', 'knowledge distillation', 'GPU training', 'model evaluation and benchmarking'],
+      fr: ['modèles de substitution', 'transfer learning', 'distillation de connaissances', 'entraînement sur GPU', 'évaluation et comparaison de modèles'],
     },
   },
   {
     category: { en: 'Mathematics', fr: 'Mathématiques' },
     items: {
-      en: ['statistical learning', 'kernel methods', 'convex optimization'],
-      fr: ['apprentissage statistique', 'méthodes à noyaux', 'optimisation convexe'],
+      en: ['statistical learning', 'kernel methods', 'convex optimization', 'signal processing'],
+      fr: ['apprentissage statistique', 'méthodes à noyaux', 'optimisation convexe', 'traitement du signal'],
     },
   },
   {
     category: { en: 'Programming', fr: 'Programmation' },
-    items: same(['Python', 'C', 'C++', 'Java', 'R', 'MATLAB', 'SQL', 'Bash']),
+    items: same(['Python', 'C', 'C++', 'Java', 'JavaScript', 'TypeScript', 'R', 'MATLAB', 'SQL', 'Bash']),
   },
   {
     category: { en: 'Tools', fr: 'Outils' },
-    items: same(['Git', 'Docker', 'Linux', 'LaTeX', 'PostgreSQL', 'MongoDB', 'Neo4j', 'React', 'Next.js', 'Node.js']),
+    items: same(['Git', 'Docker', 'Linux', 'Windows', 'LaTeX', 'PostgreSQL', 'MongoDB', 'Neo4j', 'React', 'Next.js', 'Node.js']),
   },
   {
     category: { en: 'Languages', fr: 'Langues' },

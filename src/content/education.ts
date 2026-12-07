@@ -13,8 +13,8 @@ export interface EducationBackground {
 export const educationBackground: EducationBackground[] = [
   {
     degree: {
-      en: "Master's Degree, Data Science and Artificial Intelligence",
-      fr: 'Master Data Science et Intelligence Artificielle',
+      en: "Courses from the Master's in Data Science and Artificial Intelligence",
+      fr: 'Cours du Master Data Science et Intelligence Artificielle',
     },
     institution: {
       en: 'Institut Polytechnique de Paris',

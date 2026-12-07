@@ -35,6 +35,11 @@ const About = () => {
             />
             <ul className="mt-6 space-y-1 font-display text-sm text-primaryText-700 dark:text-primaryText-300">
               <li>
+                <a className={linkClass} href={t(siteMetadata.cv)} target="_blank" rel="noopener">
+                  {t({ en: 'My CV (PDF)', fr: 'Mon CV (PDF)' })}
+                </a>
+              </li>
+              <li>
                 <a className={linkClass} href={`mailto:${siteMetadata.email}`}>
                   {siteMetadata.email}
                 </a>

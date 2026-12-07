@@ -64,12 +64,12 @@ export const researchInterests: ResearchInterest[] = [
       fr: 'Deep learning efficace et compression des modèles',
     },
     description: {
-      en: 'Smaller and faster neural networks at inference: quantization, parameter-efficient adaptation (LoRA/QLoRA), lightweight architectures (ShuffleNet, EfficientNet), and what compression costs in accuracy compared with the original model.',
-      fr: "Des réseaux de neurones plus légers et plus rapides à l'inférence : quantification, adaptation légère (LoRA/QLoRA), architectures compactes (ShuffleNet, EfficientNet), et ce que la compression coûte en précision face au modèle d'origine.",
+      en: 'Smaller and faster neural networks at inference: quantization, knowledge distillation, parameter-efficient adaptation (LoRA/QLoRA), lightweight architectures (ShuffleNet, EfficientNet), and what compression costs in accuracy compared with the original model.',
+      fr: "Des réseaux de neurones plus légers et plus rapides à l'inférence : quantification, distillation de connaissances, adaptation légère (LoRA/QLoRA), architectures compactes (ShuffleNet, EfficientNet), et ce que la compression coûte en précision face au modèle d'origine.",
     },
     basis: {
-      en: 'LoRA/QLoRA fine-tuning, lightweight models at Stellantis',
-      fr: 'Fine-tuning LoRA/QLoRA, modèles légers chez Stellantis',
+      en: 'Distilling a ViT into a ResNet-18, LoRA/QLoRA fine-tuning, lightweight models at Stellantis',
+      fr: 'Distillation d\'un ViT dans un ResNet-18, fine-tuning LoRA/QLoRA, modèles légers chez Stellantis',
     },
   },
   {

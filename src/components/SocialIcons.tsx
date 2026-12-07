@@ -45,3 +45,14 @@ export function MailIcon(props: React.SVGProps<SVGSVGElement>) {
     </svg>
   )
 }
+
+export function DocumentIcon(props: React.SVGProps<SVGSVGElement>) {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" {...props}>
+      <path
+        fillRule="evenodd"
+        d="M7 3a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8.414A2 2 0 0 0 18.414 7L15 3.586A2 2 0 0 0 13.586 3H7Zm5 7a.75.75 0 0 1 .75.75v3.69l1.22-1.22a.75.75 0 1 1 1.06 1.06l-2.5 2.5a.75.75 0 0 1-1.06 0l-2.5-2.5a.75.75 0 1 1 1.06-1.06l1.22 1.22v-3.69A.75.75 0 0 1 12 10Z"
+      />
+    </svg>
+  )
+}

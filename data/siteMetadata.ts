@@ -26,6 +26,8 @@ interface SiteMetadata {
     instagram: string
   }
   siteUrl: string
+  /** One-page CV, public PDF in public/cv/ */
+  cv: I18n<string>
   email: string
   phoneNumber: string
   contactTitle: I18n<string>
@@ -72,6 +74,7 @@ const siteMetadata: SiteMetadata = {
     instagram: 'https://www.instagram.com/cedrick_frame',
   },
   siteUrl: 'https://cedrick-tchakonte.github.io',
+  cv: { en: '/cv/CV_Cedrick_Tchakonte_EN.pdf', fr: '/cv/CV_Cedrick_Tchakonte_FR.pdf' },
   email: 'cedrick.tchakonte@ensta.fr',
   phoneNumber: '+33 7 58 74 41 86',
   contactTitle: { en: 'Contact', fr: 'Contact' },

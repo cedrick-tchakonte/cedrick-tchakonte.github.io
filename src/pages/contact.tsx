@@ -125,6 +125,14 @@ const Contact = () => {
                 </dd>
               </div>
               <div>
+                <dt className={labelClass}>CV</dt>
+                <dd className="mt-1">
+                  <a className={textLink} href={t(siteMetadata.cv)} target="_blank" rel="noopener">
+                    {t({ en: 'Download my CV (PDF, one page)', fr: 'Télécharger mon CV (PDF, une page)' })}
+                  </a>
+                </dd>
+              </div>
+              <div>
                 <dt className={labelClass}>{t({ en: 'Elsewhere', fr: 'Ailleurs' })}</dt>
                 <dd className="mt-1 flex flex-wrap gap-x-5">
                   <a className={textLink} href={siteMetadata.socials.linkedin}>

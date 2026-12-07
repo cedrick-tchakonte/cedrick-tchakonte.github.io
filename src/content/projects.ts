@@ -24,8 +24,8 @@ export const projectGroups: ProjectGroup[] = [
           fr: 'Distiller un vision transformer dans un ResNet-18',
         },
         description: {
-          en: 'Knowledge distillation from a ViT-B/16 teacher to a ResNet-18 student on ImageNet-100: can a small convolutional network learn what a much larger transformer has learned, and what does it lose on the way?',
-          fr: "Distillation de connaissances d'un ViT-B/16 enseignant vers un ResNet-18 élève sur ImageNet-100 : un petit réseau convolutif peut-il apprendre ce qu'un transformer bien plus grand a appris, et que perd-il au passage ?",
+          en: 'I reimplemented distillation methods from the literature (Hinton et al., DeiT, FitNets, Liu et al.) in PyTorch and compared them on 8 student models, measuring accuracy, robustness, calibration and inference cost. The best ResNet-18 keeps 87% of the ViT-B/16 accuracy on ImageNet-100 (77.2% against 88.3%) with 7.7 times fewer parameters and 9.7 times fewer FLOPs.',
+          fr: "J'ai réimplémenté des méthodes de distillation issues d'articles (Hinton et al., DeiT, FitNets, Liu et al.) en PyTorch et je les ai comparées sur 8 modèles élèves, en mesurant précision, robustesse, calibration et coût d'inférence. Le meilleur ResNet-18 garde 87 % de la précision du ViT-B/16 sur ImageNet-100 (77,2 % contre 88,3 %) avec 7,7 fois moins de paramètres et 9,7 fois moins de FLOPs.",
         },
         context: { en: 'Technical exercise, Kaggle, 2026', fr: 'Exercice technique, Kaggle, 2026' },
       },
@@ -80,6 +80,39 @@ export const projectGroups: ProjectGroup[] = [
     projects: [
       {
         title: {
+          en: 'Decoding strategies and answer bias in a small LLM',
+          fr: "Stratégies de décodage et biais de réponse d'un petit LLM",
+        },
+        description: {
+          en: 'Top-k, top-p and beam search implemented for Qwen2.5 (0.5B parameters) and evaluated on an entailment task. The model answered "yes" far too often; a constrained yes/no prompt, an explanation of the task and a few examples (few-shot) reduced that bias.',
+          fr: "Top-k, top-p et beam search mis en œuvre pour Qwen2.5 (0,5 milliard de paramètres) et évalués sur une tâche d'implication entre phrases. Le modèle répondait beaucoup trop souvent « oui » ; une question fermée, une explication de la tâche et quelques exemples (few-shot) ont réduit ce biais.",
+        },
+        context: { en: 'Language Modeling course, IP Paris, 2026, in pairs', fr: 'Cours Language Modeling, IP Paris, 2026, en binôme' },
+      },
+      {
+        title: {
+          en: 'Fine-tuning BERT for sentiment analysis',
+          fr: "Fine-tuning de BERT pour l'analyse de sentiment",
+        },
+        description: {
+          en: 'BERT fine-tuned on SST-2 with the Hugging Face Trainer on GPU, varying the learning rate, the number of epochs, the amount of data and the batch size. The amount of data mattered most.',
+          fr: "BERT fine-tuné sur SST-2 avec le Trainer de Hugging Face sur GPU, en faisant varier le taux d'apprentissage, le nombre d'époques, la quantité de données et la taille de lot. C'est la quantité de données qui a compté le plus.",
+        },
+        context: { en: 'Language Modeling course, IP Paris, 2026, in pairs', fr: 'Cours Language Modeling, IP Paris, 2026, en binôme' },
+      },
+      {
+        title: {
+          en: 'Rebuilding a Transformer encoder',
+          fr: "Reconstruire l'encodeur d'un Transformer",
+        },
+        description: {
+          en: 'The core of an encoder-only Transformer rebuilt in PyTorch from the original paper: multi-head attention, positional embeddings and encoder blocks.',
+          fr: "Le cœur d'un Transformer à encodeur seul reconstruit en PyTorch à partir de l'article d'origine : attention multi-têtes, plongements de position et blocs d'encodeur.",
+        },
+        context: { en: 'Language Modeling course, IP Paris, 2026, in pairs', fr: 'Cours Language Modeling, IP Paris, 2026, en binôme' },
+      },
+      {
+        title: {
           en: 'Statistical and neural language models',
           fr: 'Modèles de langage statistiques et neuronaux',
         },
@@ -99,6 +132,22 @@ export const projectGroups: ProjectGroup[] = [
           fr: "Un LSTM au niveau caractère (Keras) entraîné sur Les Fleurs du Mal, pour comparer le décodage glouton, l'échantillonnage avec température et top-k, et la recherche en faisceau.",
         },
         context: { en: 'Language Modeling course, IP Paris, 2026', fr: 'Cours Language Modeling, IP Paris, 2026' },
+      },
+    ],
+  },
+  {
+    name: { en: 'Learning theory', fr: "Théorie de l'apprentissage" },
+    projects: [
+      {
+        title: {
+          en: 'Double descent in random-feature kernel regression',
+          fr: 'Double descente en régression à noyau par features aléatoires',
+        },
+        description: {
+          en: 'A Gaussian kernel approximated with random Fourier features, the approximation error falling from 0.84 with 10 features to 0.03 with 10,000. Then double descent reproduced on MNIST: the test error peaks when the number of features matches the number of training points, and ridge regularization removes the peak.',
+          fr: "Un noyau gaussien approché par des random Fourier features, l'erreur d'approximation passant de 0,84 avec 10 features à 0,03 avec 10 000. Puis la double descente reproduite sur MNIST : l'erreur de test culmine quand le nombre de features égale le nombre de points d'entraînement, et la régularisation ridge fait disparaître ce pic.",
+        },
+        context: { en: 'Kernel Machines course, IP Paris, 2026', fr: 'Cours Kernel Machines, IP Paris, 2026' },
       },
     ],
   },

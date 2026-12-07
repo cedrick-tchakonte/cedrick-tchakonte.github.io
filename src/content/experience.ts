@@ -68,8 +68,8 @@ export const experiences: ExperienceItem[] = [
   },
   {
     title: {
-      en: 'Junior AI Research Engineer',
-      fr: 'Ingénieur de recherche IA junior',
+      en: 'Machine Learning Research Intern',
+      fr: 'Stagiaire de recherche en Machine Learning',
     },
     company: { en: 'Objectware', fr: 'Objectware' },
     date: { en: 'Sept 2025 - Jan 2026', fr: 'Sept. 2025 - Janv. 2026' },
