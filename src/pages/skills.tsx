@@ -2,7 +2,7 @@ import Head from 'next/head'
 import { SimpleLayout } from '@/components/SimpleLayout'
 import siteMetadata from '@/data/siteMetadata'
 import { useT } from '@/i18n'
-import { skills } from '@/content/skills'
+import { skillIcons, skills } from '@/content/skills'
 
 export default function Skills() {
   const t = useT()
@@ -35,8 +35,26 @@ export default function Skills() {
               <dt className="font-display font-semibold text-primaryText-900 dark:text-primaryText-50">
                 {t(skillCategory.category)}
               </dt>
-              <dd className="text-primaryText-700 dark:text-primaryText-300">
-                {t(skillCategory.items).join(', ')}
+              <dd>
+                <ul className="flex flex-wrap gap-2">
+                  {t(skillCategory.items).map((item) => {
+                    const Icon = skillIcons[item]
+                    return (
+                      <li
+                        key={item}
+                        className="inline-flex items-center gap-1.5 rounded-sm border border-primaryText-300 bg-white px-2.5 py-0.5 text-[0.95rem] text-primaryText-800 dark:border-primaryText-700 dark:bg-primaryText-900 dark:text-primaryText-200"
+                      >
+                        {Icon && (
+                          <Icon
+                            aria-hidden="true"
+                            className="h-3.5 w-3.5 flex-none text-accent-700 dark:text-accent-300"
+                          />
+                        )}
+                        {item}
+                      </li>
+                    )
+                  })}
+                </ul>
               </dd>
             </div>
           ))}

@@ -1,4 +1,5 @@
 import Head from 'next/head'
+import Image from 'next/image'
 
 import { SimpleLayout } from '@/components/SimpleLayout'
 import { SectionHeading } from '@/components/SectionHeading'
@@ -57,12 +58,15 @@ export default function Dreams() {
           {labs.map((lab) => (
             <li
               key={lab.name}
-              className="flex items-baseline justify-between gap-4 border-t border-primaryText-200 py-3 dark:border-primaryText-800"
+              className="flex items-center justify-between gap-4 border-t border-primaryText-200 py-3 dark:border-primaryText-800"
             >
               <a
                 href={lab.href}
-                className="font-display font-semibold text-primaryText-900 underline-offset-4 hover:underline hover:decoration-accent-500 dark:text-primaryText-50"
+                className="inline-flex items-center gap-3 font-display font-semibold text-primaryText-900 underline-offset-4 hover:underline hover:decoration-accent-500 dark:text-primaryText-50"
               >
+                <span className="flex h-7 w-7 flex-none items-center justify-center rounded-sm bg-white p-1">
+                  <Image src={lab.logo} alt="" width={20} height={20} unoptimized className="h-5 w-5 object-contain" />
+                </span>
                 {lab.name}
               </a>
               <span className="text-right text-sm text-primaryText-500 dark:text-primaryText-400">

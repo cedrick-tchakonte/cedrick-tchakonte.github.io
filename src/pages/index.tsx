@@ -3,15 +3,19 @@ import Image from 'next/image'
 import { motion } from 'framer-motion'
 
 import { Container } from '@/components/Container'
+import LogoStrip from '@/components/LogoStrip'
 import NowSection from '@/components/NowSection'
 import CallToAction from '@/components/CallToAction'
 import siteMetadata from '@/data/siteMetadata'
+import { GitHubIcon, LinkedInIcon, MailIcon } from '@/components/SocialIcons'
 import { useT } from '@/i18n'
 import { fadeUp, stagger } from '@/lib/motion'
 import avatarImage from '@/images/avatar.jpg'
 
 const textLink =
-  'underline decoration-primaryText-300 underline-offset-4 hover:decoration-accent-500 dark:decoration-primaryText-600'
+  'inline-flex items-center gap-2 underline decoration-primaryText-300 underline-offset-4 hover:decoration-accent-500 dark:decoration-primaryText-600'
+
+const iconClass = 'h-4 w-4 flex-none fill-current text-accent-700 dark:text-accent-300'
 
 const Home = () => {
   const t = useT()
@@ -59,12 +63,15 @@ const Home = () => {
               className="mt-8 flex flex-wrap gap-x-6 gap-y-2 font-display text-sm font-medium text-primaryText-700 dark:text-primaryText-300"
             >
               <a className={textLink} href={`mailto:${siteMetadata.email}`}>
+                <MailIcon className={iconClass} />
                 {siteMetadata.email}
               </a>
               <a className={textLink} href={siteMetadata.socials.linkedin}>
+                <LinkedInIcon className={iconClass} />
                 LinkedIn
               </a>
               <a className={textLink} href={siteMetadata.socials.github}>
+                <GitHubIcon className={iconClass} />
                 GitHub
               </a>
             </motion.p>
@@ -82,6 +89,7 @@ const Home = () => {
         </motion.div>
       </Container>
 
+      <LogoStrip />
       <NowSection />
       <CallToAction />
     </>

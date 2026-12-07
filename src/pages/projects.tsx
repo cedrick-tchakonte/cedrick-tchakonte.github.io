@@ -1,6 +1,7 @@
 import Head from 'next/head'
 
 import { Card } from '@/components/Card'
+import { GitHubIcon } from '@/components/SocialIcons'
 import { SimpleLayout } from '@/components/SimpleLayout'
 import { projectsData } from '@/content/projects'
 import siteMetadata from '@/data/siteMetadata'
@@ -39,7 +40,8 @@ export default function Projects() {
                 <Card.Meta className="mt-1">{t(project.category)}</Card.Meta>
                 <Card.Description>{t(project.description)}</Card.Description>
                 {project.href && (
-                  <Card.Cta className="mt-4">
+                  <Card.Cta className="mt-4 inline-flex items-center gap-1.5">
+                    <GitHubIcon aria-hidden="true" className="h-4 w-4 fill-current" />
                     {t({ en: 'Code on GitHub', fr: 'Code sur GitHub' })}
                   </Card.Cta>
                 )}

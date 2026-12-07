@@ -1,3 +1,28 @@
+import type { IconType } from 'react-icons'
+import { FaJava } from 'react-icons/fa'
+import {
+  SiC,
+  SiCplusplus,
+  SiDocker,
+  SiGit,
+  SiGnubash,
+  SiJupyter,
+  SiKeras,
+  SiLatex,
+  SiLinux,
+  SiMongodb,
+  SiNeo4J,
+  SiNextdotjs,
+  SiNodedotjs,
+  SiOpencv,
+  SiPostgresql,
+  SiPython,
+  SiPytorch,
+  SiR,
+  SiReact,
+  SiScikitlearn,
+  SiTensorflow,
+} from 'react-icons/si'
 import type { I18n } from '@/i18n'
 
 export interface SkillCategory {
@@ -6,6 +31,32 @@ export interface SkillCategory {
 }
 
 const same = (items: string[]): I18n<string[]> => ({ en: items, fr: items })
+
+/** Brand marks shown next to tool names that have one. */
+export const skillIcons: Record<string, IconType> = {
+  PyTorch: SiPytorch,
+  TensorFlow: SiTensorflow,
+  Keras: SiKeras,
+  'scikit-learn': SiScikitlearn,
+  OpenCV: SiOpencv,
+  Jupyter: SiJupyter,
+  Python: SiPython,
+  C: SiC,
+  'C++': SiCplusplus,
+  Java: FaJava,
+  R: SiR,
+  Bash: SiGnubash,
+  Git: SiGit,
+  Docker: SiDocker,
+  Linux: SiLinux,
+  LaTeX: SiLatex,
+  PostgreSQL: SiPostgresql,
+  MongoDB: SiMongodb,
+  Neo4j: SiNeo4J,
+  React: SiReact,
+  'Next.js': SiNextdotjs,
+  'Node.js': SiNodedotjs,
+}
 
 export const skills: SkillCategory[] = [
   {
