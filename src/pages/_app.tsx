@@ -31,7 +31,9 @@ export default function App({ Component, pageProps, router }: AppProps) {
   const path = pathname === '/' ? '/' : `${pathname}/`
   const enUrl = `${siteUrl}${path}`
   const frUrl = `${siteUrl}/fr${path}`
-  const canonical = getLocaleFromPath(router.pathname) === 'fr' ? frUrl : enUrl
+  const isFrench = getLocaleFromPath(router.pathname) === 'fr'
+  const canonical = isFrench ? frUrl : enUrl
+  const ogImage = `${siteUrl}/images/og-image.jpg`
 
   return (
     <LanguageProvider>
@@ -41,6 +43,21 @@ export default function App({ Component, pageProps, router }: AppProps) {
           <link rel="alternate" hrefLang="en" href={enUrl} />
           <link rel="alternate" hrefLang="fr" href={frUrl} />
           <link rel="alternate" hrefLang="x-default" href={enUrl} />
+          <meta key="og:type" property="og:type" content="website" />
+          <meta key="og:site_name" property="og:site_name" content={siteMetadata.author} />
+          <meta key="og:url" property="og:url" content={canonical} />
+          <meta key="og:title" property="og:title" content={siteMetadata.author} />
+          <meta
+            key="og:description"
+            property="og:description"
+            content={siteMetadata.description[isFrench ? 'fr' : 'en']}
+          />
+          <meta key="og:image" property="og:image" content={ogImage} />
+          <meta property="og:image:width" content="1200" />
+          <meta property="og:image:height" content="630" />
+          <meta property="og:locale" content={isFrench ? 'fr_FR' : 'en_US'} />
+          <meta name="twitter:card" content="summary_large_image" />
+          <meta name="twitter:image" content={ogImage} />
         </Head>
       )}
       {/* Every framer-motion animation honours the OS "reduce motion" setting. */}

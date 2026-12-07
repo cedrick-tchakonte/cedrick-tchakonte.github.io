@@ -54,11 +54,9 @@ export const educationBackground: EducationBackground[] = [
     },
     highlights: {
       en: [
-        'Courses: machine learning, image recognition, statistical learning, control theory, robot navigation',
         'Admissible to École Polytechnique; admitted to ENSTA Paris, Télécom Paris and ENSAE (international entrance exam)',
       ],
       fr: [
-        "Cours : machine learning, reconnaissance d'images, apprentissage statistique, automatique, navigation robotique",
         "Admissible à l'École polytechnique ; admis à l'ENSTA Paris, Télécom Paris et l'ENSAE (concours international)",
       ],
     },

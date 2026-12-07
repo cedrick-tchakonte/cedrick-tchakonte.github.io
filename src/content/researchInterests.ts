@@ -20,7 +20,7 @@ export const researchInterests: ResearchInterest[] = [
     },
   },
   {
-    title: { en: 'Learned Simulation', fr: 'Simulation apprise' },
+    title: { en: 'Learned simulation', fr: 'Simulation apprise' },
     description: {
       en: 'Models that replace costly physical simulations, and their evaluation.',
       fr: 'Modèles qui remplacent des simulations physiques coûteuses, et leur évaluation.',
@@ -32,7 +32,7 @@ export const researchInterests: ResearchInterest[] = [
   },
   {
     title: {
-      en: '3D Deep Learning and Computer Vision',
+      en: '3D deep learning and computer vision',
       fr: 'Deep learning 3D et vision par ordinateur',
     },
     description: {
@@ -60,7 +60,7 @@ export const researchInterests: ResearchInterest[] = [
   },
   {
     title: {
-      en: 'Efficient Deep Learning and Model Compression',
+      en: 'Efficient deep learning and model compression',
       fr: 'Deep learning efficace et compression des modèles',
     },
     description: {
@@ -73,7 +73,7 @@ export const researchInterests: ResearchInterest[] = [
     },
   },
   {
-    title: { en: 'Robustness of Vision Models', fr: 'Robustesse des modèles de vision' },
+    title: { en: 'Robustness of vision models', fr: 'Robustesse des modèles de vision' },
     description: {
       en: 'How vision models react to small, targeted input changes.',
       fr: 'Comment les modèles de vision réagissent à de petites modifications ciblées.',

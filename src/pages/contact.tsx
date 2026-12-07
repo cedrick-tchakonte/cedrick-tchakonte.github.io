@@ -119,7 +119,7 @@ const Contact = () => {
               <div>
                 <dt className={labelClass}>{t({ en: 'Phone', fr: 'Par téléphone' })}</dt>
                 <dd className="mt-1">
-                  <a className={textLink} href={`tel:${siteMetadata.phoneNumber}`}>
+                  <a className={textLink} href={`tel:${siteMetadata.phoneNumber.replace(/ /g, '')}`}>
                     {siteMetadata.phoneNumber}
                   </a>
                 </dd>

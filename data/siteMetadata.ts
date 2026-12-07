@@ -73,7 +73,7 @@ const siteMetadata: SiteMetadata = {
   },
   siteUrl: 'https://cedrick-tchakonte.github.io',
   email: 'cedrick.tchakonte@ensta.fr',
-  phoneNumber: '0758744186',
+  phoneNumber: '+33 7 58 74 41 86',
   contactTitle: { en: 'Contact', fr: 'Contact' },
   contactSubtitle: {
     en: 'For an internship, a PhD position or a question about one of my projects, the simplest is to write to me. I usually answer within a couple of days.',

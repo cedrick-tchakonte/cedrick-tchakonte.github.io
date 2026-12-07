@@ -61,7 +61,7 @@ export default function Document(props: DocumentProps) {
           href="/favicon-16x16.png"
         />
         <link rel="manifest" href="/site.webmanifest" />
-        <meta name="msapplication-TileColor" content="#000000" />
+        <meta name="msapplication-TileColor" content="#1a5a3a" />
         {/* Browser UI color matches the page background (primaryText-50 / primaryText-950). */}
         <meta
           name="theme-color"
