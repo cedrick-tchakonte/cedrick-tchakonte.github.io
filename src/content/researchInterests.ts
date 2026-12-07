@@ -9,6 +9,17 @@ export interface ResearchInterest {
 
 export const researchInterests: ResearchInterest[] = [
   {
+    title: { en: 'Multimodal models, VLMs and VLAs', fr: 'Modèles multimodaux, VLM et VLA' },
+    description: {
+      en: 'Models that learn from images, 3D data and text at the same time: vision-language models (VLMs), and vision-language-action models (VLAs) that turn what they see and read into actions, for robots for instance.',
+      fr: "Des modèles qui apprennent à la fois des images, des données 3D et du texte : les modèles vision-langage (VLM), et les modèles vision-langage-action (VLA) qui traduisent ce qu'ils voient et lisent en actions, pour un robot par exemple.",
+    },
+    basis: {
+      en: 'Multimodal dataset at Stellantis',
+      fr: 'Jeu de données multimodal chez Stellantis',
+    },
+  },
+  {
     title: { en: 'Learned Simulation', fr: 'Simulation apprise' },
     description: {
       en: 'Models that replace costly physical simulations, and their evaluation.',
@@ -31,17 +42,6 @@ export const researchInterests: ResearchInterest[] = [
     basis: {
       en: 'Stellantis, Point Clouds and 3D Modeling (MVA)',
       fr: 'Stellantis, Nuages de points et modélisation 3D (MVA)',
-    },
-  },
-  {
-    title: { en: 'Multimodal Learning and VLMs', fr: 'Apprentissage multimodal et VLM' },
-    description: {
-      en: 'Learning jointly from images, 3D data and text.',
-      fr: "Apprendre à partir d'images, de données 3D et de texte.",
-    },
-    basis: {
-      en: 'Multimodal dataset at Stellantis',
-      fr: 'Jeu de données multimodal chez Stellantis',
     },
   },
   {

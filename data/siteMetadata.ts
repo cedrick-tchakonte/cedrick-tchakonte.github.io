@@ -48,8 +48,8 @@ const siteMetadata: SiteMetadata = {
     fr: 'Cedrick Tchakonte',
   },
   description: {
-    en: 'Cedrick Tchakonte, final-year engineering student in artificial intelligence at ENSTA Paris (IP Paris). Deep learning, computer vision, 3D data and language models.',
-    fr: "Cedrick Tchakonte, élève ingénieur en dernière année d'intelligence artificielle à l'ENSTA Paris (IP Paris). Apprentissage profond, vision par ordinateur, données 3D et modèles de langage.",
+    en: 'Cedrick Tchakonte, final-year engineering student in artificial intelligence at ENSTA Paris (IP Paris). Deep learning, computer vision, multimodal models (VLMs, VLAs) and 3D data.',
+    fr: "Cedrick Tchakonte, élève ingénieur en dernière année d'intelligence artificielle à l'ENSTA Paris (IP Paris). Apprentissage profond, vision par ordinateur, modèles multimodaux (VLM, VLA) et données 3D.",
   },
   author: 'Cedrick Tchakonte',
   authorHeadline: {
@@ -57,8 +57,8 @@ const siteMetadata: SiteMetadata = {
     fr: "Élève ingénieur en IA à l'ENSTA Paris",
   },
   authorAbout: {
-    en: "I'm in my final year of engineering at ENSTA Paris, on the artificial intelligence track. I mostly work on deep learning and computer vision, and I would like research to become my job.",
-    fr: "Je suis en dernière année d'école d'ingénieurs à l'ENSTA Paris, en parcours intelligence artificielle. Je travaille surtout sur l'apprentissage profond et la vision par ordinateur, et j'aimerais faire de la recherche mon métier.",
+    en: "I'm in my final year of engineering at ENSTA Paris, on the artificial intelligence track. I mostly work on deep learning and computer vision, and what excites me most right now is multimodal AI, VLMs and VLAs. I would like research to become my job.",
+    fr: "Je suis en dernière année d'école d'ingénieurs à l'ENSTA Paris, en parcours intelligence artificielle. Je travaille surtout sur l'apprentissage profond et la vision par ordinateur, et ce qui me passionne le plus en ce moment, c'est l'IA multimodale, les VLM et les VLA. J'aimerais faire de la recherche mon métier.",
   },
   authorAboutExtended: {
     en: "I joined ENSTA Paris in 2024 and I am now in my final year, on the artificial intelligence track, and I also take master's courses at IP Paris and in the MVA.\n\nAt Stellantis I worked on pedestrian safety. The question was whether a model could predict, from a 3D scan of a vehicle front, the injury criteria that are normally measured with crash tests and finite-element simulations. I built the dataset and trained 3D models (CNNs and graph networks) on it. That internship taught me most of what I know about data that is scarce, messy and expensive to produce.\n\nBefore that, at STMicroelectronics, I looked at why language models struggle to write hardware code, a niche field with very little training data. At Objectware I worked on decision-support tools built on LLMs. Then, until November 2026, I worked at RagLogic, through ENSTA's Junior Enterprise, on a Graph RAG system for financial regulation.\n\nAfter these years in industry, I want to move closer to research. I am looking for a six-month end-of-studies internship from April 2027, in a lab or a research team, in France or abroad, and I am open to a PhD afterwards.",
