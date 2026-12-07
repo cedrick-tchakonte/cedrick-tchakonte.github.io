@@ -7,7 +7,7 @@ interface Certification {
   issuer: string
   date: string
   description: string
-  logo: string
+  logo?: string
   verificationLink?: string
 }
 
@@ -21,12 +21,11 @@ const CertificationCard = ({
 
   return (
     <Card className="h-full">
-      <Card.Logo
-        src={certification.logo}
-        alt={`${certification.issuer} logo`}
-      />
+      {certification.logo && (
+        <Card.Logo src={certification.logo} alt={`${certification.issuer} logo`} className="mb-6" />
+      )}
 
-      <Card.Title className="mt-6 line-clamp-2">
+      <Card.Title className="line-clamp-2">
         {certification.name}
       </Card.Title>
       <Card.Subtitle>{certification.issuer}</Card.Subtitle>

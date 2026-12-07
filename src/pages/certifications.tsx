@@ -23,8 +23,8 @@ export default function Certifications() {
       <PageLayout
         title={t({ en: 'Certifications', fr: 'Certifications' })}
         subtitle={t({
-          en: 'Online courses I completed on top of school, mostly in deep learning, plus some cybersecurity and software development.',
-          fr: "Des cours en ligne suivis en plus de l'école, surtout en deep learning, et un peu de cybersécurité et de développement logiciel.",
+          en: 'Online courses I completed on top of school, mostly in deep learning and science communication, plus some cybersecurity and software development.',
+          fr: "Des cours en ligne suivis en plus de l'école, surtout en deep learning et en communication scientifique, et un peu de cybersécurité et de développement logiciel.",
         })}
       >
         <ul

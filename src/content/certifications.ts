@@ -5,11 +5,20 @@ export interface Certification {
   issuer: string
   date: I18n<string>
   description: I18n<string>
-  logo: string
+  logo?: string
   verificationLink?: string
 }
 
 export const certifications: Certification[] = [
+  {
+    name: 'Promote your Scientific Results',
+    issuer: 'Coursera | Institut Mines-Télécom',
+    date: { en: 'December 2026', fr: 'Décembre 2026' },
+    description: {
+      en: 'How to pitch my research clearly to different audiences, present and answer questions at scientific events, and handle interviews with journalists. Passed with 100%.',
+      fr: "Présenter clairement ma recherche à différents publics, intervenir et répondre aux questions lors d'événements scientifiques, et préparer une interview avec des journalistes. Obtenu avec 100 %.",
+    },
+  },
   {
     name: 'Machine Learning Specialization',
     issuer: 'Stanford University & DeepLearning.AI',
