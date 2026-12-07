@@ -1,199 +1,64 @@
-import { type StaticImageData } from 'next/image'
-import type { IconType } from 'react-icons'
-import { FaRocket, FaGraduationCap, FaFlask, FaSquareRootAlt } from 'react-icons/fa'
-import { type I18n } from '@/i18n'
-import amiLogo from '@/images/dreams/ami.png'
-import metaLogo from '@/images/dreams/meta.png'
-import deepmindLogo from '@/images/dreams/deepmind.png'
-import openaiLogo from '@/images/dreams/openai.png'
-import anthropicLogo from '@/images/dreams/anthropic.png'
-import mistralLogo from '@/images/dreams/mistral.png'
-import nvidiaLogo from '@/images/dreams/nvidia.png'
-import milaLogo from '@/images/dreams/mila.png'
-import huggingfaceLogo from '@/images/dreams/huggingface.png'
-import xaiLogo from '@/images/dreams/xai.png'
-import microsoftLogo from '@/images/dreams/microsoft.png'
-import kyutaiLogo from '@/images/dreams/kyutai.png'
+import type { I18n } from '@/i18n'
 
-export interface DreamLab {
+/** Research teams whose work I follow, with what they are known for. */
+export interface Lab {
   name: string
   focus: I18n<string>
-  description: I18n<string>
   href: string
-  logo: StaticImageData
 }
 
-export const dreamLabs: DreamLab[] = [
-  {
-    name: 'AMI Labs',
-    focus: { en: 'World Models (Paris)', fr: "Modèles du monde (Paris)" },
-    description: {
-      en: "Yann LeCun's Paris-based frontier lab building world models: AI that learns abstract representations of the real world to predict, plan and act safely and reliably.",
-      fr: "Le laboratoire de pointe de Yann LeCun, basé à Paris, qui construit des modèles du monde : une IA capable d'apprendre des représentations abstraites du monde réel pour prédire, planifier et agir de façon sûre et fiable.",
-    },
-    href: 'https://amilabs.xyz/',
-    logo: amiLogo,
-  },
-  {
-    name: 'Google DeepMind',
-    focus: { en: 'AGI & Scientific Discovery', fr: "IA générale et découverte scientifique" },
-    description: {
-      en: 'From AlphaFold to Gemini, DeepMind treats intelligence as a scientific frontier, blending deep and reinforcement learning to solve problems that matter.',
-      fr: "D'AlphaFold à Gemini, DeepMind aborde l'intelligence comme une frontière scientifique, mêlant apprentissage profond et par renforcement pour résoudre des problèmes qui comptent.",
-    },
-    href: 'https://deepmind.google/',
-    logo: deepmindLogo,
-  },
-  {
-    name: 'Meta FAIR',
-    focus: { en: 'Open Frontier Research', fr: "Recherche de pointe ouverte" },
-    description: {
-      en: "Meta's Fundamental AI Research lab advances open science in LLMs, computer vision and self-supervised learning: foundational work I want to contribute to.",
-      fr: "Le laboratoire de recherche fondamentale en IA de Meta fait progresser la science ouverte autour des LLM, de la vision par ordinateur et de l'apprentissage auto-supervisé : des travaux fondamentaux auxquels je veux contribuer.",
-    },
-    href: 'https://ai.meta.com/research/',
-    logo: metaLogo,
-  },
-  {
-    name: 'OpenAI',
-    focus: { en: 'Frontier General-Purpose AI', fr: "IA généraliste de pointe" },
-    description: {
-      en: 'Building frontier general-purpose AI systems and the tooling around them, while pushing the limits of what large models can reason about and create.',
-      fr: "Construire des systèmes d'IA généralistes de pointe et les outils qui les entourent, tout en repoussant les limites de ce que les grands modèles peuvent raisonner et créer.",
-    },
-    href: 'https://openai.com/',
-    logo: openaiLogo,
-  },
-  {
-    name: 'Anthropic',
-    focus: { en: 'AI Safety & Interpretability', fr: "Sûreté et interprétabilité de l'IA" },
-    description: {
-      en: 'An AI safety lab building reliable, interpretable and steerable systems (Claude). The blend of rigorous research and a real focus on safety deeply resonates with me.',
-      fr: "Un laboratoire dédié à la sûreté de l'IA, qui construit des systèmes fiables, interprétables et contrôlables (Claude). Ce mélange de recherche rigoureuse et d'attention réelle portée à la sûreté me parle profondément.",
-    },
-    href: 'https://www.anthropic.com/',
-    logo: anthropicLogo,
-  },
-  {
-    name: 'Mistral AI',
-    focus: { en: 'Efficient Open Models', fr: "Modèles ouverts et efficients" },
-    description: {
-      en: 'A European frontier lab building remarkably efficient open-weight language models, proving that cutting-edge AI can be both performant and accessible.',
-      fr: "Un laboratoire européen de pointe qui développe des modèles de langage à poids ouverts remarquablement efficients, prouvant qu'une IA de pointe peut être à la fois performante et accessible.",
-    },
-    href: 'https://mistral.ai/',
-    logo: mistralLogo,
-  },
-  {
-    name: 'NVIDIA Research',
-    focus: { en: 'AI & Accelerated Computing', fr: "IA et calcul accéléré" },
-    description: {
-      en: 'Where AI meets accelerated computing: GPUs, generative models, simulation and robotics. The hardware and software that power the entire field are invented here.',
-      fr: "Là où l'IA rencontre le calcul accéléré : GPU, modèles génératifs, simulation et robotique. Le matériel et les logiciels qui font tourner tout le domaine sont inventés ici.",
-    },
-    href: 'https://www.nvidia.com/en-us/research/',
-    logo: nvidiaLogo,
-  },
-  {
-    name: 'Microsoft Research',
-    focus: { en: 'AI & Fundamental Research', fr: "IA et recherche fondamentale" },
-    description: {
-      en: 'One of the largest industrial research organizations in the world, advancing AI, systems and theory, and turning research into technology used by billions of people.',
-      fr: "L'une des plus grandes organisations de recherche industrielle au monde, qui fait progresser l'IA, les systèmes et la théorie, et transforme la recherche en technologies utilisées par des milliards de personnes.",
-    },
-    href: 'https://www.microsoft.com/en-us/research/',
-    logo: microsoftLogo,
-  },
-  {
-    name: 'Mila',
-    focus: { en: 'Academic AI Research (Montreal)', fr: "Recherche académique en IA (Montréal)" },
-    description: {
-      en: "Founded by Yoshua Bengio, Mila is one of the world's leading academic AI institutes, a dream place to pursue a PhD at the deep-learning frontier.",
-      fr: "Fondé par Yoshua Bengio, Mila est l'un des plus grands instituts de recherche académique en IA au monde, un lieu rêvé pour faire une thèse à la frontière de l'apprentissage profond.",
-    },
-    href: 'https://mila.quebec/en',
-    logo: milaLogo,
-  },
-  {
-    name: 'Hugging Face',
-    focus: { en: 'Open-Source AI', fr: "IA open source" },
-    description: {
-      en: 'The home of open-source machine learning, from the Transformers library to a hub of shared models and datasets. French-founded and beloved by the whole ML community.',
-      fr: "La maison de l'apprentissage automatique open source, de la bibliothèque Transformers à une plateforme de modèles et de jeux de données partagés. Fondée par des Français et adorée par toute la communauté du ML.",
-    },
-    href: 'https://huggingface.co/',
-    logo: huggingfaceLogo,
-  },
-  {
-    name: 'xAI',
-    focus: { en: 'Frontier AI', fr: "IA de pointe" },
-    description: {
-      en: 'A frontier AI company building advanced general-purpose models (Grok) with massive compute, racing at the leading edge of the field.',
-      fr: "Une entreprise d'IA de pointe qui construit des modèles généralistes avancés (Grok) avec une puissance de calcul colossale, à la course en tête du domaine.",
-    },
-    href: 'https://x.ai/',
-    logo: xaiLogo,
-  },
-  {
-    name: 'Kyutai',
-    focus: { en: 'Open-Science AI (Paris)', fr: "IA en science ouverte (Paris)" },
-    description: {
-      en: 'A Paris-based open-science AI lab releasing models and research in the open, including real-time speech systems, pushing European AI at the cutting edge.',
-      fr: "Un laboratoire d'IA parisien en science ouverte qui publie ses modèles et ses recherches en libre accès, y compris des systèmes vocaux en temps réel, et pousse l'IA européenne à la pointe.",
-    },
-    href: 'https://kyutai.org/',
-    logo: kyutaiLogo,
-  },
+export const labs: Lab[] = [
+  { name: 'AMI Labs', focus: { en: 'World models, Paris', fr: 'Modèles du monde, Paris' }, href: 'https://amilabs.xyz/' },
+  { name: 'Google DeepMind', focus: { en: 'From AlphaFold to Gemini', fr: "D'AlphaFold à Gemini" }, href: 'https://deepmind.google/' },
+  { name: 'Meta FAIR', focus: { en: 'Self-supervised learning and vision', fr: 'Apprentissage auto-supervisé et vision' }, href: 'https://ai.meta.com/research/' },
+  { name: 'Mila', focus: { en: 'Academic lab, Montreal', fr: 'Laboratoire académique, Montréal' }, href: 'https://mila.quebec/en' },
+  { name: 'Kyutai', focus: { en: 'Open science, speech models, Paris', fr: 'Science ouverte, modèles de parole, Paris' }, href: 'https://kyutai.org/' },
+  { name: 'Mistral AI', focus: { en: 'Open-weight language models, Paris', fr: 'Modèles de langage ouverts, Paris' }, href: 'https://mistral.ai/' },
+  { name: 'Anthropic', focus: { en: 'Interpretability and safety', fr: 'Interprétabilité et sûreté' }, href: 'https://www.anthropic.com/' },
+  { name: 'OpenAI', focus: { en: 'Large language models', fr: 'Grands modèles de langage' }, href: 'https://openai.com/' },
+  { name: 'NVIDIA Research', focus: { en: 'Generative models, simulation, robotics', fr: 'Modèles génératifs, simulation, robotique' }, href: 'https://www.nvidia.com/en-us/research/' },
+  { name: 'Microsoft Research', focus: { en: 'Fundamental research', fr: 'Recherche fondamentale' }, href: 'https://www.microsoft.com/en-us/research/' },
+  { name: 'Hugging Face', focus: { en: 'Open-source models and tools', fr: 'Modèles et outils open source' }, href: 'https://huggingface.co/' },
+  { name: 'xAI', focus: { en: 'Large language models', fr: 'Grands modèles de langage' }, href: 'https://x.ai/' },
 ]
 
 export const vision: I18n<string>[] = [
   {
-    en: "I love maths, and AI is where maths starts to think. I get pulled into papers late at night, then spend the next morning rebuilding them to see if they really work.",
-    fr: "J'aime les maths, et l'IA est l'endroit où les maths se mettent à penser. Je me plonge dans des articles tard le soir, puis je passe la matinée suivante à les reconstruire pour voir s'ils fonctionnent vraiment.",
+    en: 'I like mathematics, and what I enjoy in deep learning is trying to understand why a model works, not only making it work. The projects I learned the most from are the ones where the data was scarce or odd, and where I had to think before training anything.',
+    fr: "J'aime les mathématiques, et ce qui me plaît dans l'apprentissage profond, c'est d'essayer de comprendre pourquoi un modèle fonctionne, pas seulement de le faire fonctionner. Les projets où j'ai le plus appris sont ceux où les données étaient rares ou étranges, et où il fallait réfléchir avant d'entraîner quoi que ce soit.",
   },
   {
-    en: "I don't just want to use these models, I want to understand them and help build the next ones: genuine research, with people who push me, on problems that matter.",
-    fr: "Je ne veux pas seulement utiliser ces modèles, je veux les comprendre et aider à construire les prochains : de la vraie recherche, avec des personnes qui me tirent vers le haut, sur des problèmes qui comptent.",
+    en: 'So the plan is simple: an end-of-studies internship in a research team, then a PhD, then research as a job.',
+    fr: "Le plan est donc assez simple, un stage de fin d'études dans une équipe de recherche, puis une thèse, puis la recherche comme métier.",
   },
 ]
 
 export interface Goal {
-  icon: IconType
   title: I18n<string>
   description: I18n<string>
 }
 
+/** In order: what comes next, then after. */
 export const goals: Goal[] = [
   {
-    icon: FaRocket,
-    title: { en: 'End-of-studies internship (PFE)', fr: "Stage de fin d'études (PFE)" },
+    title: { en: 'End-of-studies internship, from April 2027', fr: "Stage de fin d'études, à partir d'avril 2027" },
     description: {
-      en: 'Join a world-class AI lab, in France or abroad, for my final-year internship and work shoulder to shoulder with researchers building the next generation of models.',
-      fr: "Rejoindre un laboratoire d'IA de classe mondiale, en France ou à l'étranger, pour mon stage de fin d'études et travailler côte à côte avec des chercheurs qui construisent la prochaine génération de modèles.",
+      en: 'Six months in a research lab or an industrial research team, in France or abroad, ideally on vision, 3D data or multimodal models.',
+      fr: "Six mois dans un laboratoire ou une équipe de recherche industrielle, en France ou à l'étranger, idéalement sur la vision, les données 3D ou les modèles multimodaux.",
     },
   },
   {
-    icon: FaGraduationCap,
-    title: { en: 'Pursue a PhD', fr: "Poursuivre en thèse" },
+    title: { en: 'A PhD', fr: 'Une thèse' },
     description: {
-      en: 'Continue into a doctorate to go deep on a hard research problem at the frontier of artificial intelligence.',
-      fr: "Continuer en doctorat pour approfondir un problème de recherche difficile à la frontière de l'intelligence artificielle.",
+      en: 'Spend three years on one hard question, with people who know more than I do.',
+      fr: "Passer trois ans sur une question difficile, avec des gens qui en savent plus que moi.",
     },
   },
   {
-    icon: FaFlask,
-    title: { en: 'Work on cutting-edge AI', fr: "Travailler sur l'IA de pointe" },
+    title: { en: 'Research as a job', fr: 'La recherche comme métier' },
     description: {
-      en: 'Contribute to foundation models, multimodal learning, reinforcement learning and AI for science, where the most exciting problems live.',
-      fr: "Contribuer aux modèles de fondation, à l'apprentissage multimodal, à l'apprentissage par renforcement et à l'IA pour la science, là où vivent les problèmes les plus passionnants.",
-    },
-  },
-  {
-    icon: FaSquareRootAlt,
-    title: { en: 'Bridge maths and technology', fr: "Faire le pont entre maths et technologie" },
-    description: {
-      en: 'Bring rigorous mathematics together with engineering to build systems that are not only powerful, but principled and genuinely useful.',
-      fr: "Réunir des mathématiques rigoureuses et l'ingénierie pour construire des systèmes qui ne sont pas seulement puissants, mais aussi rigoureux et réellement utiles.",
+      en: 'In a lab or in industry, as long as the work is published and the problems are real.',
+      fr: "Dans un laboratoire ou en entreprise, tant que le travail est publié et que les problèmes sont réels.",
     },
   },
 ]

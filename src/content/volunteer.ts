@@ -33,14 +33,12 @@ export const volunteerActivities: VolunteerActivity[] = [
     date: { en: 'April 2025 - Present', fr: 'Avril 2025 - Présent' },
     description: {
       en: [
-        'Budget management and sponsorship of cultural events for the association.',
-        'Coordination of cultural events and activities for the ENSTA community.',
-        'Working with diverse teams to organize events that promote African culture and community engagement.',
+        "I manage the association's budget and look for sponsors.",
+        'We organize cultural events around Africa for the ENSTA community.',
       ],
       fr: [
-        "Gestion du budget et recherche de sponsors pour les événements culturels de l'association.",
-        "Coordination d'événements et d'activités culturels pour la communauté de l'ENSTA.",
-        "Collaboration avec des équipes variées pour organiser des événements valorisant la culture africaine et l'engagement communautaire.",
+        "Je gère le budget de l'association et je cherche des sponsors.",
+        "Nous organisons des événements culturels autour de l'Afrique pour la communauté de l'ENSTA.",
       ],
     },
     location: { en: 'ENSTA Paris, France', fr: 'ENSTA Paris, France' },
@@ -53,14 +51,12 @@ export const volunteerActivities: VolunteerActivity[] = [
     date: { en: 'November 2024 - Present', fr: 'Novembre 2024 - Présent' },
     description: {
       en: [
-        'Actively contributing to community support and inclusion initiatives with 30+ volunteers.',
-        'Assisting up to 10 individuals with mobility disabilities during running events using joëlettes.',
-        'Leading high school training sessions where I teach students to assemble and operate joëlettes while promoting inclusion.',
+        'With a team of about thirty volunteers, we push joëlettes (one-wheeled all-terrain chairs) during running races, so that people with reduced mobility can take part, up to ten per race.',
+        'I also teach high school students how to assemble and steer a joëlette.',
       ],
       fr: [
-        "Contribution active à des initiatives d'entraide et d'inclusion aux côtés de plus de 30 bénévoles.",
-        "Accompagnement de jusqu'à 10 personnes à mobilité réduite lors de courses, à l'aide de joëlettes.",
-        "Animation de sessions de formation en lycée où j'apprends aux élèves à monter et à manœuvrer les joëlettes tout en promouvant l'inclusion.",
+        "Avec une trentaine de bénévoles, nous poussons des joëlettes pendant des courses, pour que des personnes à mobilité réduite puissent y participer, jusqu'à dix par course.",
+        "J'apprends aussi à des lycéens à monter et à manœuvrer une joëlette.",
       ],
     },
     location: { en: 'Paris, France', fr: 'Paris, France' },

@@ -62,16 +62,16 @@ export default function Document(props: DocumentProps) {
         />
         <link rel="manifest" href="/site.webmanifest" />
         <meta name="msapplication-TileColor" content="#000000" />
-        {/* Browser UI color matches the page background (zinc-50 / zinc-950). */}
+        {/* Browser UI color matches the page background (primaryText-50 / primaryText-950). */}
         <meta
           name="theme-color"
           media="(prefers-color-scheme: light)"
-          content="#fafafa"
+          content="#f6f7f5"
         />
         <meta
           name="theme-color"
           media="(prefers-color-scheme: dark)"
-          content="#09090b"
+          content="#0f1612"
         />
       </Head>
 

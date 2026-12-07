@@ -29,13 +29,11 @@ export const educationBackground: EducationBackground[] = [
     },
     highlights: {
       en: [
-        '2nd in France and 41st worldwide (QS World University Rankings 2026)',
         'M2 Data Science (École Polytechnique): Convex Analysis and Optimization Theory',
         'M2 Data & AI (IP Paris): Kernel Machines, Deep Learning, Language Modeling',
         'MVA (ENS Paris-Saclay): Point Clouds and 3D Modeling',
       ],
       fr: [
-        '2ᵉ en France et 41ᵉ mondial (QS World University Rankings 2026)',
         "M2 Data Science (École polytechnique) : Analyse convexe et théorie de l'optimisation",
         'M2 Data & IA (IP Paris) : Méthodes à noyaux, Deep Learning, Language Modeling',
         'MVA (ENS Paris-Saclay) : Nuages de points et modélisation 3D',
@@ -55,18 +53,16 @@ export const educationBackground: EducationBackground[] = [
     startDate: { en: 'August 2024', fr: 'Août 2024' },
     endDate: { en: 'December 2027', fr: 'Décembre 2027' },
     description: {
-      en: 'Prestigious French engineering school. Final year on a specialization track in Artificial Intelligence: machine learning, image recognition, microprocessor architecture, robotic navigation.',
-      fr: "Grande école d'ingénieurs prestigieuse en France. Dernière année en parcours de spécialisation en intelligence artificielle : apprentissage automatique, reconnaissance d'images, architecture des microprocesseurs, navigation robotique.",
+      en: 'Final year on the artificial intelligence track, with machine learning, image recognition, microprocessor architecture and robot navigation.',
+      fr: "Dernière année en parcours intelligence artificielle, avec de l'apprentissage automatique, de la reconnaissance d'images, de l'architecture des microprocesseurs et de la navigation robotique.",
     },
     highlights: {
       en: [
-        "2nd among French engineering schools (L'Étudiant ranking, 2025)",
-        'Relevant Courses: Machine Learning, Image Recognition, Statistical Learning, Control Theory, Robotic Navigation',
+        'Courses: machine learning, image recognition, statistical learning, control theory, robot navigation',
         'Admissible to École Polytechnique; admitted to ENSTA Paris, Télécom Paris and ENSAE (international entrance exam)',
       ],
       fr: [
-        "2ᵉ école d'ingénieurs française (classement L'Étudiant 2025)",
-        "Cours pertinents : machine learning, reconnaissance d'images, apprentissage statistique, automatique, navigation robotique",
+        "Cours : machine learning, reconnaissance d'images, apprentissage statistique, automatique, navigation robotique",
         "Admissible à l'École polytechnique ; admis à l'ENSTA Paris, Télécom Paris et l'ENSAE (concours international)",
       ],
     },

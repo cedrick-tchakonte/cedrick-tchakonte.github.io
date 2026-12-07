@@ -1,5 +1,4 @@
 import type { StaticImageData } from 'next/image'
-import { FaCalendarAlt } from 'react-icons/fa'
 
 import { Card } from '@/components/Card'
 
@@ -17,7 +16,7 @@ type BackgroundEducationCardProps = {
   education: Education
 }
 
-/** Education entry in the shared card family. Scroll reveal is owned by the page list. */
+/** One degree: school logo, title, dates, description and highlights. */
 const BackgroundEducationCard = ({
   education,
 }: BackgroundEducationCardProps) => {
@@ -35,7 +34,7 @@ const BackgroundEducationCard = ({
           <Card.Title>{education.degree}</Card.Title>
           <Card.Subtitle>{education.institution}</Card.Subtitle>
           <Card.Meta className="mt-2">
-            <Card.MetaItem icon={FaCalendarAlt}>
+            <Card.MetaItem>
               {education.startDate} - {education.endDate}
             </Card.MetaItem>
           </Card.Meta>

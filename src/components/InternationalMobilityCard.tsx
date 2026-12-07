@@ -1,6 +1,5 @@
 import React from 'react'
 import Image, { type StaticImageData } from 'next/image'
-import { FaCalendarAlt } from 'react-icons/fa'
 
 import { Card } from '@/components/Card'
 import { useT } from '@/i18n'
@@ -20,7 +19,7 @@ type InternationalMobilityCardProps = {
   location: Location
 }
 
-/** Mobility place in the shared card family. Scroll reveal is owned by the page grid. */
+/** One city: photo, place, dates and what I did there. */
 const InternationalMobilityCard = ({
   location,
 }: InternationalMobilityCardProps) => {
@@ -29,11 +28,11 @@ const InternationalMobilityCard = ({
   return (
     <Card className="h-full">
       {/* Photo */}
-      <div className="relative aspect-[16/10] w-full overflow-hidden rounded-xl bg-primaryText-100 ring-1 ring-primaryText-900/5 dark:bg-primaryText-800 dark:ring-white/10">
+      <div className="relative aspect-[16/10] w-full overflow-hidden rounded-sm bg-primaryText-100 dark:bg-primaryText-800">
         <Image
           src={location.image}
           alt={location.city}
-          className="object-cover transition-transform duration-500 ease-smooth motion-safe:group-hover:scale-[1.02]"
+          className="object-cover"
           fill
           sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
         />
@@ -47,18 +46,14 @@ const InternationalMobilityCard = ({
         <Card.Subtitle>{location.university}</Card.Subtitle>
       )}
       <Card.Meta className="mt-2">
-        <Card.MetaItem icon={FaCalendarAlt}>
+        <Card.MetaItem>
           {location.startDate === location.endDate
             ? location.startDate
             : `${location.startDate} - ${location.endDate}`}
         </Card.MetaItem>
       </Card.Meta>
 
-      {/* About the place */}
-      <h4 className="mt-5 text-sm font-semibold text-primaryText-900 dark:text-primaryText-50">
-        {t({ en: 'About', fr: 'À propos de' })} {location.city}
-      </h4>
-      <p className="mt-1 text-sm leading-6 text-primaryText-600 dark:text-primaryText-400">
+      <p className="mt-4 text-base leading-7 text-primaryText-700 dark:text-primaryText-300">
         {location.description}
       </p>
 

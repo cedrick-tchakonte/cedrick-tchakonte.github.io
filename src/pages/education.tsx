@@ -1,10 +1,8 @@
 import Head from 'next/head'
-import { motion } from 'framer-motion'
 import { SimpleLayout } from '@/components/SimpleLayout'
 import BackgroundEducationCard from '@/components/BackgroundEducationCard'
 import siteMetadata from '@/data/siteMetadata'
 import { useT } from '@/i18n'
-import { fadeUp, reveal, stagger } from '@/lib/motion'
 import { educationBackground } from '@/content/education'
 
 export default function Education() {
@@ -23,15 +21,15 @@ export default function Education() {
         />
       </Head>
       <SimpleLayout
-        title={t({ en: 'Education Background', fr: 'Parcours académique' })}
+        title={t({ en: 'Education', fr: 'Formation' })}
         intro={t({
-          en: 'Here is a detailed view of my academic journey, showcasing the institutions I attended, degrees earned, and achievements during my studies.',
-          fr: "Voici une vue détaillée de mon parcours académique, présentant les établissements que j'ai fréquentés, les diplômes obtenus et les réussites marquantes de mes études.",
+          en: 'An engineering degree at ENSTA Paris, taken alongside graduate courses at IP Paris and in the MVA. Both end in December 2027.',
+          fr: "Un diplôme d'ingénieur à l'ENSTA Paris, suivi en parallèle de cours de master à l'IP Paris et au MVA. Les deux se terminent en décembre 2027.",
         })}
       >
-        <motion.ul role="list" className="space-y-6" variants={stagger} {...reveal}>
+        <ul role="list" className="space-y-6">
           {educationBackground.map((education, index) => (
-            <motion.li key={index} variants={fadeUp}>
+            <li key={index}>
               <BackgroundEducationCard
                 education={{
                   degree: t(education.degree),
@@ -43,9 +41,9 @@ export default function Education() {
                   highlights: t(education.highlights),
                 }}
               />
-            </motion.li>
+            </li>
           ))}
-        </motion.ul>
+        </ul>
       </SimpleLayout>
     </>
   )

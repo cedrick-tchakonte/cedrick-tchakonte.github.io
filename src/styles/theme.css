@@ -1,32 +1,48 @@
 /*
- * Global base styles. Everything else (colors, surfaces, motion) is expressed
- * with Tailwind utility classes: see tailwind.config.js and src/lib/motion.ts.
+ * Global base styles. Colors, surfaces and spacing are Tailwind utilities:
+ * see tailwind.config.js.
  */
 
 html {
-  /* Clip accidental horizontal overflow at the viewport. */
   overflow-x: hidden;
-  /* Thin, neutral (zinc) scrollbars that follow the theme. */
   scrollbar-width: thin;
-  scrollbar-color: #d4d4d8 transparent;
+  scrollbar-color: #b8c0b8 transparent;
 }
 
 html.dark {
   color-scheme: dark;
-  scrollbar-color: #3f3f46 transparent;
+  scrollbar-color: #38423c transparent;
 }
 
 body {
-  /*
-   * `clip` (unlike `hidden`) does not turn <body> into its own scroll container,
-   * so the window keeps scrolling: the sticky header, the avatar scroll effect
-   * and scroll restoration between pages all rely on `window.scrollY`.
-   */
+  /* `clip` keeps the window as the scroll container (unlike `hidden`). */
   overflow-x: clip;
+  font-family: theme('fontFamily.serif');
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  font-optical-sizing: auto;
+}
+
+h1,
+h2,
+h3,
+h4,
+nav,
+button,
+label,
+input,
+textarea,
+select {
+  font-family: theme('fontFamily.display');
+}
+
+::selection {
+  background: theme('colors.sun');
+  color: theme('colors.primaryText.950');
 }
 
 /* Visible keyboard focus ring, added by the `focus-visible` polyfill (see _app). */
 .focus-visible:focus {
-  outline: 2px solid #0ea5e9;
+  outline: 2px solid theme('colors.accent.500');
   outline-offset: 2px;
 }

@@ -1,12 +1,9 @@
 import Head from 'next/head'
-import { motion } from 'framer-motion'
 import { EntryCard } from '@/components/EntryCard'
-import { SectionHeading } from '@/components/SectionHeading'
 import { SimpleLayout } from '@/components/SimpleLayout'
 import { volunteerActivities } from '@/content/volunteer'
 import siteMetadata from '@/data/siteMetadata'
 import { useT } from '@/i18n'
-import { fadeUp, reveal, stagger } from '@/lib/motion'
 
 export default function Volunteer() {
   const t = useT()
@@ -25,33 +22,30 @@ export default function Volunteer() {
       </Head>
       <SimpleLayout
         title={t({
-          en: 'Volunteer Work & Community Involvement',
+          en: 'Volunteering',
           fr: 'Engagement associatif',
         })}
         intro={t({
-          en: "I believe in giving back to the community. Here are some of the volunteer activities and initiatives I'm involved in.",
-          fr: "Je crois en l'importance de rendre à la communauté. Voici quelques-unes des activités bénévoles et initiatives dans lesquelles je m'investis.",
+          en: "What I do at school and around it, outside of my studies.",
+          fr: "Ce que je fais à l'école et autour, en dehors des cours.",
         })}
       >
-        <SectionHeading
-          title={t({ en: 'Community Involvement', fr: 'Mon engagement' })}
-          className="mb-8"
-        />
-        <motion.ul role="list" className="space-y-6" variants={stagger} {...reveal}>
+        <ul role="list" className="space-y-12">
           {volunteerActivities.map((activity, index) => (
-            <motion.li key={index} variants={fadeUp}>
+            <li key={index}>
               <EntryCard
                 logo={activity.logo}
                 logoAlt={activity.organization}
-                title={`${t(activity.title)} ${t({ en: 'at', fr: 'chez' })} ${activity.organization}`}
+                title={t(activity.title)}
+                organization={activity.organization}
                 date={t(activity.date)}
                 location={t(activity.location)}
                 bullets={t(activity.description)}
                 link={activity.link}
               />
-            </motion.li>
+            </li>
           ))}
-        </motion.ul>
+        </ul>
       </SimpleLayout>
     </>
   )

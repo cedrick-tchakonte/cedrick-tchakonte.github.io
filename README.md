@@ -13,24 +13,23 @@ Code source de mon portfolio, en ligne en [anglais](https://cedrick-tchakonte.gi
 
 Élève ingénieur en dernière année à l'**ENSTA Paris** (Institut Polytechnique de Paris), spécialisé en intelligence artificielle, et inscrit au master **Data Science et Intelligence Artificielle** de l'IP Paris. J'ai travaillé sur des modèles de substitution 3D chez Stellantis, sur la génération de jumeaux numériques chez STMicroelectronics, et je suis aujourd'hui ingénieur IA junior chez RagLogic (Station F).
 
-Je cherche un **stage de fin d'études de 6 mois en machine learning, à partir de début 2027**, en France ou à l'étranger, idéalement orienté recherche.
+Je cherche un **stage de fin d'études de 6 mois en machine learning, à partir d'avril 2027**, en France ou à l'étranger, idéalement orienté recherche.
 
 ## Contenu du site
 
 | Page | Contenu |
 | ---- | ------- |
-| À propos | Mon parcours et ce qui m'anime |
-| Formation, Certifications | Études à l'ENSTA Paris et à l'IP Paris, certifications |
-| Mobilité | Les villes où j'ai étudié et travaillé |
-| Expérience, Projets, Compétences | Stages, projets de vision par ordinateur et de ML, outils |
-| Bénévolat, Loisirs | Engagement associatif et centres d'intérêt |
-| Rêves | Les laboratoires d'IA que je vise et mes prochains objectifs |
-| Contact | Formulaire (EmailJS) et coordonnées |
+| À propos | Mon parcours |
+| Parcours | Expérience, formation, certifications, lieux |
+| Travaux | Projets, thèmes de recherche, compétences |
+| À côté | Associatif, loisirs, ce que je vise |
+| Contact | Coordonnées et formulaire (EmailJS) |
 
 ## Stack technique
 
 - **Next.js 15** (pages router) en export statique, **TypeScript**
-- **Tailwind CSS** et **Framer Motion** pour le style et les animations
+- **Tailwind CSS** pour le style, **Framer Motion** pour la seule animation (l'entrée de page)
+- Polices Bricolage Grotesque (titres) et Source Serif 4 (texte), servies localement via Fontsource
 - Site bilingue : les pages anglaises sont à la racine, les pages françaises dans `src/pages/fr/`, et chaque texte est défini en `{ en, fr }`
 - Contenu séparé du code : `data/siteMetadata.ts` et `src/content/*.ts`
 - **GitHub Pages**, déployé par GitHub Actions

@@ -55,8 +55,8 @@ export const mobilityData: MobilityLocation[] = [
       country: 'France',
       image: '/images/grenoble.jpg',
       description: {
-        en: 'Completed a Research and Development Internship at STMicroelectronics, working on Digital Twin simulations and AI-assisted workflows for documentation analysis.',
-        fr: "J'ai effectué un stage de recherche et développement chez STMicroelectronics, en travaillant sur des simulations de jumeaux numériques et des workflows assistés par l'IA pour l'analyse de documentation.",
+        en: 'R&D internship at STMicroelectronics, on generating digital twins and using LLMs to read technical documentation.',
+        fr: "Stage de R&D chez STMicroelectronics, sur la génération de jumeaux numériques et l'usage des LLM pour lire la documentation technique.",
       },
       startDate: '2025',
       endDate: '2025',
@@ -67,8 +67,8 @@ export const mobilityData: MobilityLocation[] = [
       country: 'Côte d\'Ivoire',
       image: '/images/yamoussoukro.jpg',
       description: {
-        en: "Spent 1 week there for oral entrance exams to the Ecole Polytechnique (l'X), experiencing the competitive engineering school selection process.",
-        fr: "J'y ai passé une semaine pour les oraux du concours d'entrée à l'École Polytechnique (l'X), découvrant le processus de sélection des grandes écoles d'ingénieurs.",
+        en: "One week there for the oral entrance exams of École Polytechnique.",
+        fr: "Une semaine sur place pour les oraux du concours d'entrée à l'École polytechnique.",
       },
       startDate: '2023',
       endDate: '2023',

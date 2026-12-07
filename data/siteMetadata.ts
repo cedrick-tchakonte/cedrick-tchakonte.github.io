@@ -11,14 +11,6 @@ interface NavLink {
   submenu?: NavSubLink[]
 }
 
-interface Testimonial {
-  comment: I18n<string>
-  author: string
-  authorTitle: I18n<string>
-  imgUrl: string
-  imageAttribution: string
-}
-
 interface SiteMetadata {
   title: I18n<string>
   description: I18n<string>
@@ -44,7 +36,6 @@ interface SiteMetadata {
   }
   siteNavLinks: NavLink[]
   siteRepo: string
-  testimonial: Testimonial
   experience: {
     title: I18n<string>
     intro: I18n<string>
@@ -53,25 +44,25 @@ interface SiteMetadata {
 
 const siteMetadata: SiteMetadata = {
   title: {
-    en: 'Portfolio of Cedrick Tchakonte',
-    fr: 'Portfolio de Cedrick Tchakonte',
+    en: 'Cedrick Tchakonte',
+    fr: 'Cedrick Tchakonte',
   },
   description: {
-    en: "I'm a final-year engineering student in AI at ENSTA Paris (IP Paris), passionate about machine learning research, deep learning and computer vision.",
-    fr: "Je suis élève ingénieur en dernière année en IA à l'ENSTA Paris (IP Paris), passionné de recherche en machine learning, de deep learning et de vision par ordinateur.",
+    en: 'Cedrick Tchakonte, final-year engineering student in artificial intelligence at ENSTA Paris (IP Paris). Deep learning, computer vision, 3D data and language models.',
+    fr: "Cedrick Tchakonte, élève ingénieur en dernière année d'intelligence artificielle à l'ENSTA Paris (IP Paris). Apprentissage profond, vision par ordinateur, données 3D et modèles de langage.",
   },
   author: 'Cedrick Tchakonte',
   authorHeadline: {
-    en: 'Final-Year Engineering Student in Artificial Intelligence | ENSTA Paris (IP Paris)',
-    fr: 'Élève ingénieur en dernière année – Intelligence Artificielle | ENSTA Paris (IP Paris)',
+    en: 'AI engineering student at ENSTA Paris',
+    fr: "Élève ingénieur en IA à l'ENSTA Paris",
   },
   authorAbout: {
-    en: "Hi, I'm Cedrick! I'm a final-year engineering student in AI at ENSTA Paris (IP Paris), also enrolled in IP Paris's Master's in Data Science & AI. I'm looking for a 6-month end-of-studies internship in machine learning from early 2027, in France or abroad, ideally research-oriented, and I'm open to continuing into a PhD.",
-    fr: "Salut, moi c'est Cedrick ! Je suis élève ingénieur en dernière année en IA à l'ENSTA Paris (IP Paris), et aussi inscrit au master Data Science & IA de l'IP Paris. Je cherche un stage de fin d'études de 6 mois en machine learning dès début 2027, en France ou à l'étranger, idéalement orienté recherche, et je suis ouvert à une poursuite en doctorat.",
+    en: "I'm in my final year of engineering at ENSTA Paris, on the artificial intelligence track. I mostly work on deep learning and computer vision, and I would like research to become my job.",
+    fr: "Je suis en dernière année d'école d'ingénieurs à l'ENSTA Paris, en parcours intelligence artificielle. Je travaille surtout sur l'apprentissage profond et la vision par ordinateur, et j'aimerais faire de la recherche mon métier.",
   },
   authorAboutExtended: {
-    en: "Cedrick is a final-year engineering student at ENSTA Paris (IP Paris), following a specialization track in Artificial Intelligence. Passionate about ML research, especially deep learning and computer vision, he is a Junior AI Engineer at RagLogic. He previously worked at Stellantis (ML research), Objectware and STMicroelectronics (R&D).",
-    fr: "Cedrick est élève ingénieur en dernière année à l'ENSTA Paris (IP Paris), où il suit un parcours de spécialisation en intelligence artificielle. Passionné de recherche en ML, en particulier de deep learning et de vision par ordinateur, il est ingénieur IA junior chez RagLogic. Il a auparavant travaillé chez Stellantis (recherche en ML), Objectware et STMicroelectronics (R&D).",
+    en: "I joined ENSTA Paris in 2024 and I am now in my final year, on the artificial intelligence track, and I also take master's courses at IP Paris and in the MVA.\n\nAt Stellantis I worked on pedestrian safety. The question was whether a model could predict, from a 3D scan of a vehicle front, the injury criteria that are normally measured with crash tests and finite-element simulations. I built the dataset and trained 3D models (CNNs and graph networks) on it. That internship taught me most of what I know about data that is scarce, messy and expensive to produce.\n\nBefore that, at STMicroelectronics, I looked at why language models struggle to write hardware code, a niche field with very little training data. At Objectware I worked on decision-support tools built on LLMs. Today I work at RagLogic, through ENSTA's Junior Enterprise, on a Graph RAG system for financial regulation.\n\nAfter these years in industry, I want to move closer to research. I am looking for a six-month end-of-studies internship from April 2027, in a lab or a research team, in France or abroad, and I am open to a PhD afterwards.",
+    fr: "J'ai rejoint l'ENSTA Paris en 2024 et je suis aujourd'hui en dernière année, en parcours intelligence artificielle, et je suis aussi des cours de master à l'IP Paris et au MVA.\n\nChez Stellantis, j'ai travaillé sur la sécurité des piétons. La question était de savoir si un modèle pouvait prédire, à partir du scan 3D de l'avant d'un véhicule, les critères de blessure qu'on mesure d'habitude avec des essais de choc et des simulations par éléments finis. J'ai construit le jeu de données et entraîné des modèles 3D dessus (réseaux convolutifs et réseaux de graphes). C'est là que j'ai le plus appris sur les données rares, imparfaites et chères à produire.\n\nAvant cela, chez STMicroelectronics, je me suis penché sur la difficulté des modèles de langage à écrire du code matériel, un domaine de niche où il existe très peu de données d'entraînement. Chez Objectware, j'ai travaillé sur des outils d'aide à la décision fondés sur des LLM. Aujourd'hui je travaille chez RagLogic, via la Junior-Entreprise de l'ENSTA, sur un système de Graph RAG pour la réglementation financière.\n\nAprès ces années en entreprise, j'ai envie de me rapprocher de la recherche. Je cherche un stage de fin d'études de six mois à partir d'avril 2027, dans un laboratoire ou une équipe de recherche, en France ou à l'étranger, et je suis ouvert à une thèse ensuite.",
   },
   socials: {
     x: 'https://x.com/Cdrick237',
@@ -83,84 +74,53 @@ const siteMetadata: SiteMetadata = {
   siteUrl: 'https://cedrick-tchakonte.github.io',
   email: 'cedrick.tchakonte@ensta.fr',
   phoneNumber: '0758744186',
-  contactTitle: { en: 'Get in touch', fr: 'Me contacter' },
+  contactTitle: { en: 'Contact', fr: 'Contact' },
   contactSubtitle: {
-    en: "I'm looking for a 6-month end-of-studies internship in machine learning from early 2027, in France or abroad, ideally research-oriented and open to a PhD afterwards. For collaborations or opportunities, reach out via the form below.",
-    fr: "Je cherche un stage de fin d'études de 6 mois en machine learning dès début 2027, en France ou à l'étranger, idéalement orienté recherche, avec une ouverture au doctorat. Pour une collaboration ou une opportunité, écris-moi via le formulaire ci-dessous.",
+    en: 'For an internship, a PhD position or a question about one of my projects, the simplest is to write to me. I usually answer within a couple of days.',
+    fr: "Pour un stage, une thèse ou une question sur l'un de mes projets, le plus simple est de m'écrire. Je réponds en général sous deux jours.",
   },
   analytics: {
     plausibleDataDomain: 'cedricktchakonte.com', // e.g. tailwind-nextjs-starter-blog.vercel.app
     googleAnalyticsId: 'G-XXXXXXX', // e.g. UA-000000-2 or G-XXXXXXX
   },
-  // Navigation structure with dropdown menus
   siteNavLinks: [
+    { name: { en: 'About', fr: 'À propos' }, href: '/about' },
     {
-      name: { en: 'Home', fr: 'Accueil' },
-      href: '/',
-    },
-    {
-      name: { en: 'About', fr: 'À propos' },
-      href: '/about',
-    },
-    {
-      name: { en: 'Academic', fr: 'Études' },
-      href: '#',
-      submenu: [
-        { name: { en: 'Education', fr: 'Formation' }, href: '/education' },
-        { name: { en: 'Certifications', fr: 'Certifications' }, href: '/certifications' },
-        { name: { en: 'International Mobility', fr: 'Mobilité internationale' }, href: '/international-mobility' },
-      ],
-    },
-    {
-      name: { en: 'Professional', fr: 'Professionnel' },
+      name: { en: 'Background', fr: 'Parcours' },
       href: '#',
       submenu: [
         { name: { en: 'Experience', fr: 'Expérience' }, href: '/experience' },
+        { name: { en: 'Education', fr: 'Formation' }, href: '/education' },
+        { name: { en: 'Certifications', fr: 'Certifications' }, href: '/certifications' },
+        { name: { en: 'Places', fr: 'Lieux' }, href: '/international-mobility' },
+      ],
+    },
+    {
+      name: { en: 'Work', fr: 'Travaux' },
+      href: '#',
+      submenu: [
         { name: { en: 'Projects', fr: 'Projets' }, href: '/projects' },
-        { name: { en: 'Research Interests', fr: 'Thèmes de recherche' }, href: '/research-interests' },
+        { name: { en: 'Research interests', fr: 'Thèmes de recherche' }, href: '/research-interests' },
         { name: { en: 'Skills', fr: 'Compétences' }, href: '/skills' },
       ],
     },
     {
-      name: { en: 'Community', fr: 'Communauté' },
+      name: { en: 'Outside work', fr: 'À côté' },
       href: '#',
       submenu: [
-        { name: { en: 'Volunteer', fr: 'Bénévolat' }, href: '/volunteer' },
+        { name: { en: 'Volunteering', fr: 'Associatif' }, href: '/volunteer' },
         { name: { en: 'Hobbies', fr: 'Loisirs' }, href: '/hobbies' },
+        { name: { en: "Where I'm headed", fr: 'Ce que je vise' }, href: '/dreams' },
       ],
     },
-    {
-      name: { en: 'Dreams', fr: 'Rêves' },
-      href: '/dreams',
-    },
-    {
-      name: { en: 'Contact', fr: 'Contact' },
-      href: '/contact',
-    },
+    { name: { en: 'Contact', fr: 'Contact' }, href: '/contact' },
   ],
   siteRepo: 'https://github.com/cedrick-tchakonte/cedrick-tchakonte.github.io',
-  testimonial: {
-    comment: {
-      en: "“I want to work at the frontier of AI, at the forefront of the innovations that will shape the years ahead. I believe AI can genuinely improve people's lives and contribute to development, and I want to help build it with rigor and clarity.”",
-      fr: "« Je veux travailler à la frontière de l'IA, à l'avant-garde des innovations qui façonneront les années à venir. Je crois que l'IA peut réellement améliorer la vie des gens et contribuer au développement, et je veux aider à la construire avec rigueur et clarté. »",
-    },
-    author: 'Cedrick Tchakonte',
-    authorTitle: {
-      en: 'Final-Year Engineering Student in Artificial Intelligence, ENSTA Paris (IP Paris)',
-      fr: 'Élève ingénieur en dernière année – Intelligence Artificielle, ENSTA Paris (IP Paris)',
-    },
-    imgUrl: '/images/avatar.jpg',
-    imageAttribution: 'Photo by Cedrick Tchakonte',
-  },
-  // Professional experience and expertise areas
   experience: {
-    title: {
-      en: "Things I've done trying to put my dent in the universe.",
-      fr: "Ce que j'ai fait pour laisser ma trace.",
-    },
+    title: { en: 'Experience', fr: 'Expérience' },
     intro: {
-      en: "I'm in my final year at ENSTA Paris (IP Paris), following a specialization track in Artificial Intelligence. I've done research and engineering at Stellantis, Objectware and STMicroelectronics, and I'm now a Junior AI Engineer at RagLogic.",
-      fr: "Je suis en dernière année à l'ENSTA Paris (IP Paris), où je suis un parcours de spécialisation en intelligence artificielle. J'ai fait de la recherche et de l'ingénierie chez Stellantis, Objectware et STMicroelectronics, et je suis maintenant ingénieur IA junior chez RagLogic.",
+      en: 'Four positions in industry since 2025, between 3D vision and language models.',
+      fr: 'Quatre expériences en entreprise depuis 2025, entre vision 3D et modèles de langage.',
     },
   },
 }

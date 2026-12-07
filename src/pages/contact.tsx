@@ -1,28 +1,18 @@
 import emailjs from '@emailjs/browser'
 import clsx from 'clsx'
-import { motion } from 'framer-motion'
-import Link from 'next/link'
 import Head from 'next/head'
 import { useState } from 'react'
-import { RiPhoneLine, RiMailLine } from 'react-icons/ri'
 import { SimpleLayout } from '@/components/SimpleLayout'
 import siteMetadata from '@/data/siteMetadata'
 import { useT } from '@/i18n'
-import { fadeUp, reveal, stagger } from '@/lib/motion'
 
-const surfaceClass =
-  'rounded-2xl border border-primaryText-200/70 bg-white p-6 shadow-sm dark:border-primaryText-800 dark:bg-primaryText-900 sm:p-8'
+const textLink =
+  'underline decoration-primaryText-300 underline-offset-4 hover:decoration-accent-500 dark:decoration-primaryText-600'
 
-const iconTileClass =
-  'flex h-11 w-11 flex-none items-center justify-center rounded-xl bg-accent-500/10 text-accent-600 ring-1 ring-inset ring-accent-500/20 dark:bg-accent-400/10 dark:text-accent-400 dark:ring-accent-400/20'
-
-const socialButtonClass =
-  'flex rounded-full bg-primaryText-100 p-2.5 text-primaryText-900 transition-colors duration-200 ease-smooth hover:bg-primaryText-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-500 dark:bg-primaryText-800 dark:text-primaryText-100 dark:hover:bg-primaryText-700'
-
-const labelClass = 'block text-sm font-medium text-primaryText-900 dark:text-primaryText-100'
+const labelClass = 'block font-display text-sm font-medium text-primaryText-900 dark:text-primaryText-100'
 
 const inputClass =
-  'mt-2 block w-full rounded-xl border-primaryText-300 bg-white px-4 py-2.5 text-primaryText-900 shadow-sm transition-colors duration-200 ease-smooth placeholder:text-primaryText-400 focus:border-accent-500 focus:ring-accent-500 dark:border-primaryText-700 dark:bg-primaryText-900 dark:text-primaryText-100'
+  'mt-2 block w-full rounded-sm border-primaryText-300 bg-white px-3 py-2.5 text-primaryText-900 placeholder:text-primaryText-400 focus:border-accent-500 focus:ring-accent-500 dark:border-primaryText-700 dark:bg-primaryText-900 dark:text-primaryText-100'
 
 const Contact = () => {
   const t = useT()
@@ -112,101 +102,47 @@ const Contact = () => {
       >
         <section aria-labelledby="contact-heading">
           <h2 id="contact-heading" className="sr-only">
-            {t({ en: 'Contact us', fr: 'Nous contacter' })}
+            {t({ en: 'Contact', fr: 'Contact' })}
           </h2>
-          <motion.div
-            className="grid grid-cols-1 gap-6 lg:grid-cols-5 lg:gap-8"
-            variants={stagger}
-            {...reveal}
+          <div
+            className="grid grid-cols-1 gap-10 lg:grid-cols-5 lg:gap-0"
           >
-            {/* Contact information */}
-            <motion.div variants={fadeUp} className={clsx(surfaceClass, 'lg:col-span-2')}>
-              <h3 className="text-lg font-semibold text-primaryText-900 dark:text-primaryText-50">
-                {t({ en: 'Contact information', fr: 'Coordonnées' })}
-              </h3>
-              <p className="mt-4 text-base leading-7 text-primaryText-600 dark:text-primaryText-400">
-                {t({
-                  en: 'Please contact me with any questions or comments you may have. You can also schedule a service through the form below.',
-                  fr: "N'hésitez pas à me contacter pour toute question ou remarque. Vous pouvez également me solliciter via le formulaire ci-dessous.",
-                })}
-              </p>
-              <dl className="mt-8 space-y-4">
-                <div className="flex items-center gap-4">
-                  <dt className={iconTileClass}>
-                    <span className="sr-only">
-                      {t({ en: 'Phone number', fr: 'Numéro de téléphone' })}
-                    </span>
-                    <RiPhoneLine className="h-5 w-5" aria-hidden="true" />
-                  </dt>
-                  <dd className="min-w-0 break-words text-base text-primaryText-700 dark:text-primaryText-300">
-                    {siteMetadata.phoneNumber}
-                  </dd>
-                </div>
-                <div className="flex items-center gap-4">
-                  <dt className={iconTileClass}>
-                    <span className="sr-only">{t({ en: 'Email', fr: 'Adresse e-mail' })}</span>
-                    <RiMailLine className="h-5 w-5" aria-hidden="true" />
-                  </dt>
-                  <dd className="whitespace-nowrap text-base text-primaryText-700 dark:text-primaryText-300">
+            <dl className="space-y-6 lg:col-span-2">
+              <div>
+                <dt className={labelClass}>{t({ en: 'Email', fr: 'Par e-mail' })}</dt>
+                <dd className="mt-1">
+                  <a className={textLink} href={`mailto:${siteMetadata.email}`}>
                     {siteMetadata.email}
-                  </dd>
-                </div>
-              </dl>
-              <ul role="list" className="mt-8 flex gap-3">
-                <li>
-                  <Link className={socialButtonClass} href={siteMetadata.socials.facebook}>
-                    <span className="sr-only">Facebook</span>
-                    <svg
-                      className="h-5 w-5"
-                      aria-hidden="true"
-                      fill="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        fillRule="evenodd"
-                        d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"
-                        clipRule="evenodd"
-                      />
-                    </svg>
-                  </Link>
-                </li>
-                <li>
-                  <Link className={socialButtonClass} href={siteMetadata.socials.github}>
-                    <span className="sr-only">GitHub</span>
-                    <svg
-                      className="h-5 w-5"
-                      aria-hidden="true"
-                      fill="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        fillRule="evenodd"
-                        d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
-                        clipRule="evenodd"
-                      />
-                    </svg>
-                  </Link>
-                </li>
-                <li>
-                  <Link className={socialButtonClass} href={siteMetadata.socials.x}>
-                    <span className="sr-only">X</span>
-                    <svg
-                      className="h-5 w-5"
-                      aria-hidden="true"
-                      fill="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.451-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644Z" />
-                    </svg>
-                  </Link>
-                </li>
-              </ul>
-            </motion.div>
+                  </a>
+                </dd>
+              </div>
+              <div>
+                <dt className={labelClass}>{t({ en: 'Phone', fr: 'Par téléphone' })}</dt>
+                <dd className="mt-1">
+                  <a className={textLink} href={`tel:${siteMetadata.phoneNumber}`}>
+                    {siteMetadata.phoneNumber}
+                  </a>
+                </dd>
+              </div>
+              <div>
+                <dt className={labelClass}>{t({ en: 'Elsewhere', fr: 'Ailleurs' })}</dt>
+                <dd className="mt-1 flex flex-wrap gap-x-5">
+                  <a className={textLink} href={siteMetadata.socials.linkedin}>
+                    LinkedIn
+                  </a>
+                  <a className={textLink} href={siteMetadata.socials.github}>
+                    GitHub
+                  </a>
+                  <a className={textLink} href={siteMetadata.socials.x}>
+                    X
+                  </a>
+                </dd>
+              </div>
+            </dl>
 
-            {/* Contact form */}
-            <motion.div variants={fadeUp} className={clsx(surfaceClass, 'lg:col-span-3')}>
-              <h3 className="text-lg font-semibold text-primaryText-900 dark:text-primaryText-50">
-                {t({ en: 'Send me a message', fr: 'Envoyez-moi un message' })}
+            <div className="border-t border-primaryText-300 pt-8 lg:col-span-3 lg:border-l lg:border-t-0 lg:pl-12 lg:pt-0 dark:border-primaryText-700">
+              <h3 className="font-display text-xl font-semibold text-primaryText-900 dark:text-primaryText-50">
+                {t({ en: 'Or leave a message here', fr: 'Ou laissez un message ici' })}
               </h3>
               <form
                 onSubmit={handleOnSubmit}
@@ -332,7 +268,7 @@ const Contact = () => {
                     type="submit"
                     disabled={status === 'sending'}
                     aria-busy={status === 'sending'}
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-accent-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors duration-200 ease-smooth hover:bg-accent-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-500 disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:bg-accent-600 sm:w-auto"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-sm bg-accent-700 px-5 py-2.5 font-display text-[0.95rem] font-semibold text-white transition-colors hover:bg-accent-800 disabled:opacity-60 sm:w-auto dark:bg-accent-300 dark:text-accent-950 dark:hover:bg-accent-200"
                   >
                     {status === 'sending' && (
                       <svg
@@ -358,12 +294,12 @@ const Contact = () => {
                     )}
                     {status === 'sending'
                       ? t({ en: 'Sending…', fr: 'Envoi…' })
-                      : t({ en: 'Submit', fr: 'Envoyer' })}
+                      : t({ en: 'Send message', fr: 'Envoyer le message' })}
                   </button>
                 </div>
               </form>
-            </motion.div>
-          </motion.div>
+            </div>
+          </div>
         </section>
       </SimpleLayout>
     </>

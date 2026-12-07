@@ -1,12 +1,10 @@
 import Head from 'next/head'
-import { motion } from 'framer-motion'
 
 import { Card } from '@/components/Card'
 import { SimpleLayout } from '@/components/SimpleLayout'
 import { researchInterests } from '@/content/researchInterests'
 import siteMetadata from '@/data/siteMetadata'
 import { useT } from '@/i18n'
-import { fadeUp, reveal, stagger } from '@/lib/motion'
 
 export default function ResearchInterests() {
   const t = useT()
@@ -25,35 +23,30 @@ export default function ResearchInterests() {
       </Head>
       <SimpleLayout
         title={t({
-          en: 'Research Interests',
+          en: 'Research interests',
           fr: 'Thèmes de recherche',
         })}
         intro={t({
-          en: 'The research questions I would like to work on, each growing out of my internships, projects and courses.',
-          fr: 'Les questions de recherche sur lesquelles je souhaite travailler, chacune née de mes stages, projets et cours.',
+          en: 'The topics I would like to work on in research. Each one comes from something I have already done, noted under it.',
+          fr: "Les sujets sur lesquels j'aimerais travailler en recherche. Chacun vient de quelque chose que j'ai déjà fait, indiqué en dessous.",
         })}
       >
-        <motion.ul
+        <ul
           role="list"
-          className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8"
-          variants={stagger}
-          {...reveal}
+          className="grid grid-cols-1 gap-x-12 gap-y-10 md:grid-cols-2"
         >
           {researchInterests.map((interest) => (
-            <motion.li key={interest.title.en} variants={fadeUp} className="grid">
+            <li key={interest.title.en} className="grid">
               <Card className="h-full">
-                <div className="relative z-10 flex h-11 w-11 items-center justify-center rounded-xl bg-accent-500/10 text-accent-600 ring-1 ring-inset ring-accent-500/20 dark:bg-accent-400/10 dark:text-accent-400 dark:ring-accent-400/20">
-                  <interest.icon className="h-5 w-5" aria-hidden="true" />
-                </div>
-                <Card.Title className="mt-6">{t(interest.title)}</Card.Title>
+                <Card.Title>{t(interest.title)}</Card.Title>
                 <Card.Description>{t(interest.description)}</Card.Description>
-                <p className="relative z-10 mt-auto pt-6 text-sm font-semibold text-accent-600 dark:text-accent-400">
+                <p className="mt-3 font-display text-sm text-primaryText-500 dark:text-primaryText-400">
                   {t(interest.basis)}
                 </p>
               </Card>
-            </motion.li>
+            </li>
           ))}
-        </motion.ul>
+        </ul>
       </SimpleLayout>
     </>
   )

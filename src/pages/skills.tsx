@@ -1,9 +1,7 @@
 import Head from 'next/head'
-import { motion } from 'framer-motion'
 import { SimpleLayout } from '@/components/SimpleLayout'
 import siteMetadata from '@/data/siteMetadata'
 import { useT } from '@/i18n'
-import { fadeUp, reveal, stagger } from '@/lib/motion'
 import { skills } from '@/content/skills'
 
 export default function Skills() {
@@ -24,45 +22,25 @@ export default function Skills() {
       <SimpleLayout
         title={t({ en: 'Skills', fr: 'Compétences' })}
         intro={t({
-          en: 'Here are the various skills and tools I have mastered in the field of computer science, with a focus on AI and robotics.',
-          fr: "Voici les différentes compétences et outils que je maîtrise dans le domaine de l'informatique, avec un accent sur l'IA et la robotique.",
+          en: 'What I use regularly, grouped by area. The details of where I used them are on the experience and projects pages.',
+          fr: "Ce que j'utilise régulièrement, regroupé par domaine. Le détail de où je m'en suis servi est sur les pages expérience et projets.",
         })}
       >
-        <div className="space-y-16 sm:space-y-20">
+        <dl className="max-w-4xl">
           {skills.map((skillCategory) => (
-            <motion.section
+            <div
               key={skillCategory.category.en}
-              variants={stagger}
-              {...reveal}
+              className="grid gap-2 border-t border-primaryText-300 py-5 sm:grid-cols-[11rem_minmax(0,1fr)] sm:gap-8 dark:border-primaryText-700"
             >
-              <motion.h2
-                variants={fadeUp}
-                className="text-2xl font-semibold tracking-tight text-primaryText-900 dark:text-primaryText-50 sm:text-3xl"
-              >
+              <dt className="font-display font-semibold text-primaryText-900 dark:text-primaryText-50">
                 {t(skillCategory.category)}
-              </motion.h2>
-              <ul
-                role="list"
-                className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4"
-              >
-                {skillCategory.items.map((skill) => (
-                  <motion.li
-                    key={typeof skill.name === 'string' ? skill.name : skill.name.en}
-                    variants={fadeUp}
-                    className="flex items-center gap-3 rounded-xl border border-primaryText-200/70 bg-white px-4 py-3 shadow-sm transition-colors duration-200 ease-smooth hover:border-accent-300/60 dark:border-primaryText-800 dark:bg-primaryText-900 dark:hover:border-accent-500/40"
-                  >
-                    <div className="flex h-9 w-9 flex-none items-center justify-center rounded-lg bg-accent-500/10 text-accent-600 ring-1 ring-inset ring-accent-500/20 dark:bg-accent-400/10 dark:text-accent-400 dark:ring-accent-400/20">
-                      <skill.icon className="h-5 w-5" aria-hidden="true" />
-                    </div>
-                    <span className="min-w-0 break-words text-sm font-medium leading-5 text-primaryText-900 dark:text-primaryText-100">
-                      {typeof skill.name === 'string' ? skill.name : t(skill.name)}
-                    </span>
-                  </motion.li>
-                ))}
-              </ul>
-            </motion.section>
+              </dt>
+              <dd className="text-primaryText-700 dark:text-primaryText-300">
+                {t(skillCategory.items).join(', ')}
+              </dd>
+            </div>
           ))}
-        </div>
+        </dl>
       </SimpleLayout>
     </>
   )

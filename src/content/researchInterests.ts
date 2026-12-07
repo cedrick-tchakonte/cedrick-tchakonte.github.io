@@ -1,13 +1,10 @@
-import type { IconType } from 'react-icons'
-import { FaVial, FaCube, FaLayerGroup, FaRobot, FaCompress, FaShieldAlt } from 'react-icons/fa'
 import type { I18n } from '@/i18n'
 
 export interface ResearchInterest {
   title: I18n<string>
   description: I18n<string>
-  // Where the interest comes from in my work (experience, project or course).
+  /** Where the interest comes from (experience, project or course). */
   basis: I18n<string>
-  icon: IconType
 }
 
 export const researchInterests: ResearchInterest[] = [
@@ -21,7 +18,6 @@ export const researchInterests: ResearchInterest[] = [
       en: 'Surrogate models at Stellantis',
       fr: 'Modèles de substitution chez Stellantis',
     },
-    icon: FaVial,
   },
   {
     title: {
@@ -36,7 +32,6 @@ export const researchInterests: ResearchInterest[] = [
       en: 'Stellantis, Point Clouds and 3D Modeling (MVA)',
       fr: 'Stellantis, Nuages de points et modélisation 3D (MVA)',
     },
-    icon: FaCube,
   },
   {
     title: { en: 'Multimodal Learning and VLMs', fr: 'Apprentissage multimodal et VLM' },
@@ -48,7 +43,6 @@ export const researchInterests: ResearchInterest[] = [
       en: 'Multimodal dataset at Stellantis',
       fr: 'Jeu de données multimodal chez Stellantis',
     },
-    icon: FaLayerGroup,
   },
   {
     title: {
@@ -63,7 +57,6 @@ export const researchInterests: ResearchInterest[] = [
       en: 'RagLogic, STMicroelectronics, Language Modeling course',
       fr: 'RagLogic, STMicroelectronics, cours Language Modeling',
     },
-    icon: FaRobot,
   },
   {
     title: {
@@ -78,7 +71,6 @@ export const researchInterests: ResearchInterest[] = [
       en: 'LoRA/QLoRA fine-tuning, lightweight models at Stellantis',
       fr: 'Fine-tuning LoRA/QLoRA, modèles légers chez Stellantis',
     },
-    icon: FaCompress,
   },
   {
     title: { en: 'Robustness of Vision Models', fr: 'Robustesse des modèles de vision' },
@@ -90,6 +82,5 @@ export const researchInterests: ResearchInterest[] = [
       en: 'Adversarial attacks on segmentation models',
       fr: 'Attaques adverses sur modèles de segmentation',
     },
-    icon: FaShieldAlt,
   },
 ]

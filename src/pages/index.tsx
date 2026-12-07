@@ -1,19 +1,17 @@
 import Head from 'next/head'
 import Image from 'next/image'
 import { motion } from 'framer-motion'
+
 import { Container } from '@/components/Container'
-import { GitHubIcon, LinkedInIcon, XIcon, InstagramIcon } from '@/components/SocialIcons'
-import SocialLink from '@/components/SocialLink'
-import Testimonial from '@/components/Testimonial'
-import Faq from '@/components/Faq'
-import FeatureSection from '@/components/FeatureSection'
+import NowSection from '@/components/NowSection'
 import CallToAction from '@/components/CallToAction'
-import DivideLine from '@/components/DivideLine'
-import AvailabilityBadge from '@/components/AvailabilityBadge'
 import siteMetadata from '@/data/siteMetadata'
 import { useT } from '@/i18n'
 import { fadeUp, stagger } from '@/lib/motion'
-import schoolLogo from '@/images/ensta-logo.png'
+import avatarImage from '@/images/avatar.jpg'
+
+const textLink =
+  'underline decoration-primaryText-300 underline-offset-4 hover:decoration-accent-500 dark:decoration-primaryText-600'
 
 const Home = () => {
   const t = useT()
@@ -23,97 +21,68 @@ const Home = () => {
       <Head>
         <title>{t(siteMetadata.title)}</title>
         <meta name="description" content={t(siteMetadata.description)} />
-        <link
-          rel="apple-touch-icon"
-          sizes="76x76"
-          href="/apple-touch-icon.png"
-        />
-        <link
-          rel="icon"
-          type="image/png"
-          sizes="32x32"
-          href="/favicon-32x32.png"
-        />
-        <link
-          rel="icon"
-          type="image/png"
-          sizes="16x16"
-          href="/favicon-16x16.png"
-        />
-        <link rel="manifest" href="/site.webmanifest" />
-        <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5" />
-        <meta name="msapplication-TileColor" content="#00aba9" />
-        <meta name="theme-color" content="#ffffff" />
       </Head>
-      <Container className="pt-16 sm:pt-20">
+
+      <Container className="pt-12 sm:pt-20">
         <motion.div
-          className="grid grid-cols-1 items-center gap-12 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16"
+          className="grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,7fr)_minmax(0,4fr)] lg:items-end lg:gap-16"
           variants={stagger}
           initial="hidden"
           animate="visible"
         >
-          <div className="max-w-2xl">
-            {/* Self-animating (fadeUp) and carries its own bottom margin */}
-            <AvailabilityBadge />
+          <div>
             <motion.h1
               variants={fadeUp}
-              className="text-4xl font-bold tracking-tight text-primaryText-900 dark:text-primaryText-50 sm:text-5xl"
+              className="font-display text-[3.25rem] font-extrabold leading-[0.92] tracking-[-0.035em] text-primaryText-900 sm:text-8xl dark:text-primaryText-50"
             >
-              {t(siteMetadata.authorHeadline)}
+              Cedrick
+              <br />
+              Tchakonte
             </motion.h1>
             <motion.p
               variants={fadeUp}
-              className="mt-6 text-base leading-7 text-primaryText-600 dark:text-primaryText-400"
+              className="mt-8 max-w-xl text-xl leading-9 text-primaryText-700 dark:text-primaryText-300"
             >
               {t(siteMetadata.authorAbout)}
             </motion.p>
-            <motion.div variants={fadeUp} className="mt-6 flex items-center gap-6">
-              <SocialLink
-                href={siteMetadata.socials.x}
-                aria-label="Follow on X"
-                icon={XIcon}
-              />
-              <SocialLink
-                href={siteMetadata.socials.github}
-                aria-label="Follow on GitHub"
-                icon={GitHubIcon}
-              />
-              <SocialLink
-                href={siteMetadata.socials.linkedin}
-                aria-label="Follow on LinkedIn"
-                icon={LinkedInIcon}
-              />
-              <SocialLink
-                href={siteMetadata.socials.instagram}
-                aria-label="Follow on Instagram"
-                icon={InstagramIcon}
-              />
-            </motion.div>
+            <motion.p
+              variants={fadeUp}
+              className="mt-6 max-w-xl border-l-4 border-sun pl-4 font-display text-base text-primaryText-800 dark:text-primaryText-200"
+            >
+              {t({
+                en: "I'm looking for a six-month end-of-studies internship from April 2027, in France or abroad.",
+                fr: "Je cherche un stage de fin d'études de six mois à partir d'avril 2027, en France ou à l'étranger.",
+              })}
+            </motion.p>
+            <motion.p
+              variants={fadeUp}
+              className="mt-8 flex flex-wrap gap-x-6 gap-y-2 font-display text-sm font-medium text-primaryText-700 dark:text-primaryText-300"
+            >
+              <a className={textLink} href={`mailto:${siteMetadata.email}`}>
+                {siteMetadata.email}
+              </a>
+              <a className={textLink} href={siteMetadata.socials.linkedin}>
+                LinkedIn
+              </a>
+              <a className={textLink} href={siteMetadata.socials.github}>
+                GitHub
+              </a>
+            </motion.p>
           </div>
-          <motion.div
-            variants={fadeUp}
-            className="mx-auto w-full max-w-sm lg:mx-0 lg:ml-auto lg:max-w-md"
-          >
-            {/* Logo on a white panel in both themes (the mark has dark text) */}
-            <div className="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-primaryText-900/5 dark:ring-white/10 sm:p-8">
-              <Image
-                src={schoolLogo}
-                alt="Ensta Paris Logo"
-                width={400}
-                height={400}
-                priority
-                className="h-auto w-full object-contain"
-              />
-            </div>
+
+          <motion.div variants={fadeUp} className="mx-auto w-full max-w-xs lg:mx-0 lg:max-w-none">
+            <Image
+              src={avatarImage}
+              alt={t({ en: 'Portrait of Cedrick Tchakonte', fr: 'Portrait de Cedrick Tchakonte' })}
+              sizes="(min-width: 1024px) 22rem, 20rem"
+              priority
+              className="aspect-[4/5] w-full rounded-sm object-cover"
+            />
           </motion.div>
         </motion.div>
       </Container>
-      <div className="mt-16 sm:mt-20">
-        <DivideLine />
-      </div>
-      <FeatureSection />
-      <Testimonial />
-      <Faq />
+
+      <NowSection />
       <CallToAction />
     </>
   )

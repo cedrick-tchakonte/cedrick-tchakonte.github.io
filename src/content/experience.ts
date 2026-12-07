@@ -25,14 +25,14 @@ export const experiences: ExperienceItem[] = [
     date: { en: 'Feb 2026 - Aug 2026', fr: 'Févr. 2026 - Août 2026' },
     description: {
       en: [
-        'Built a multimodal dataset from 3D scans, meshes and impact-test data (Euro/China/Japan NCAP).',
-        'Designed 3D CNN/GNN surrogate models with transfer learning (ResNet, ShuffleNet, EfficientNet) to predict pedestrian-protection metrics.',
-        'Benchmarked them against physical tests and finite-element simulations to support early-stage safety optimization.',
+        'Built a multimodal dataset from 3D scans, meshes and crash-test results (Euro, China and Japan NCAP).',
+        'Trained 3D models (CNNs and graph networks) to predict pedestrian-protection criteria, using transfer learning from ResNet, ShuffleNet and EfficientNet.',
+        'Compared their predictions with physical tests and finite-element simulations, so they can be used early in the design process.',
       ],
       fr: [
-        "Constitution d'un jeu de données multimodal (scans 3D, maillages, essais de choc Euro/China/Japan NCAP).",
-        'Conception de modèles de substitution 3D CNN/GNN avec transfer learning (ResNet, ShuffleNet, EfficientNet) pour prédire les critères de protection des piétons.',
-        "Comparaison aux essais physiques et aux simulations par éléments finis, pour appuyer l'optimisation de la sécurité dès les premières phases de conception.",
+        "Constitution d'un jeu de données multimodal à partir de scans 3D, de maillages et de résultats d'essais de choc (Euro, China et Japan NCAP).",
+        'Entraînement de modèles 3D (CNN et réseaux de graphes) pour prédire les critères de protection des piétons, avec du transfer learning depuis ResNet, ShuffleNet et EfficientNet.',
+        "Comparaison des prédictions aux essais physiques et aux simulations par éléments finis, pour qu'elles puissent servir dès les premières phases de conception.",
       ],
     },
     location: { en: 'GrEEn Campus Poissy, France', fr: 'GrEEn Campus Poissy, France' },
@@ -48,14 +48,14 @@ export const experiences: ExperienceItem[] = [
     date: { en: 'Nov 2025 - Present', fr: 'Nov. 2025 - Présent' },
     description: {
       en: [
-        'Co-developed an AI assistant for financial regulatory analysis, focusing on the AI layer: a Graph RAG pipeline building knowledge graphs from regulatory corpora via LLM-based entity and relation extraction.',
-        'Combined vector search with graph traversal for hybrid retrieval, improving relevance over standard RAG.',
-        'Built LLM/NLP decision-support systems for regulatory compliance; fine-tuned small language models with LoRA/QLoRA to cut compute cost.',
+        'I work on the AI side of an assistant for financial regulation, which uses LLMs to extract entities and relations from the texts and build a knowledge graph.',
+        'Hybrid retrieval that combines vector search and graph traversal, more relevant than standard RAG on these texts.',
+        'Fine-tuning of small language models with LoRA and QLoRA to keep compute costs down.',
       ],
       fr: [
-        "Co-développement d'un assistant IA d'analyse réglementaire financière, centré sur la couche IA : pipeline Graph RAG bâtissant des graphes de connaissances depuis des corpus réglementaires (extraction d'entités et de relations par LLM).",
-        "Combinaison de la recherche vectorielle et du parcours de graphe pour une recherche hybride, améliorant la pertinence par rapport au RAG classique.",
-        "Développement de systèmes d'aide à la décision LLM/NLP pour la conformité réglementaire ; fine-tuning de petits modèles de langage avec LoRA/QLoRA pour réduire le coût de calcul.",
+        "Je m'occupe de la partie IA d'un assistant d'analyse de la réglementation financière, qui extrait par LLM les entités et les relations des textes pour en faire un graphe de connaissances.",
+        "Recherche hybride qui combine recherche vectorielle et parcours du graphe, plus pertinente qu'un RAG classique sur ces textes.",
+        'Fine-tuning de petits modèles de langage avec LoRA et QLoRA pour limiter le coût de calcul.',
       ],
     },
     location: { en: 'Station F, Paris, France', fr: 'Station F, Paris, France' },
@@ -71,14 +71,12 @@ export const experiences: ExperienceItem[] = [
     date: { en: 'Sept 2025 - Jan 2026', fr: 'Sept. 2025 - Janv. 2026' },
     description: {
       en: [
-        'Created AI-based decision support systems using LLMs and NLP for predictive analytics and enterprise automation.',
-        'Fine-tuned small language models using LoRA/QLoRA for domain-specific tasks with reduced compute cost.',
-        'Collaborated with cross-functional teams to integrate AI solutions into enterprise workflows.',
+        'Decision-support tools built on LLMs and NLP, for predictive analytics and business automation.',
+        'Fine-tuning of small language models with LoRA and QLoRA on business-specific tasks.',
       ],
       fr: [
-        "Conception de systèmes d'aide à la décision fondés sur l'IA, à l'aide de LLM et de NLP, pour l'analyse prédictive et l'automatisation en entreprise.",
-        "Fine-tuning de petits modèles de langage avec LoRA/QLoRA pour des tâches métier spécifiques, à coût de calcul réduit.",
-        "Collaboration avec des équipes pluridisciplinaires pour intégrer les solutions d'IA dans les processus métier de l'entreprise.",
+        "Outils d'aide à la décision fondés sur des LLM et du NLP, pour l'analyse prédictive et l'automatisation en entreprise.",
+        'Fine-tuning de petits modèles de langage avec LoRA et QLoRA sur des tâches métier.',
       ],
     },
     location: { en: 'Paris, France', fr: 'Paris, France' },
@@ -94,14 +92,14 @@ export const experiences: ExperienceItem[] = [
     date: { en: 'May 2025 - Aug 2025', fr: 'Mai 2025 - Août 2025' },
     description: {
       en: [
-        'Automated C++ Digital-Twin generation from SoC documentation, a task where current LLMs struggle with hardware code (Verilog/VHDL).',
-        'Explored several approaches (RAG with vector databases, LoRA/QLoRA fine-tuning).',
-        'Solution integrated across ST divisions (automotive, RF, MCUs).',
+        'Automatic generation of C++ digital twins from SoC documentation, a task where current LLMs struggle because hardware code (Verilog, VHDL) is rare in their training data.',
+        'Tried several approaches, from RAG over vector databases to LoRA/QLoRA fine-tuning.',
+        'The result was picked up by several ST divisions (automotive, RF, microcontrollers).',
       ],
       fr: [
-        'Génération automatique de modèles C++ de jumeaux numériques à partir de la documentation SoC, une tâche où les LLM actuels butent sur le code matériel (Verilog/VHDL).',
-        'Exploration de plusieurs approches (RAG avec bases vectorielles, fine-tuning LoRA/QLoRA).',
-        'Solution intégrée dans plusieurs divisions ST (automobile, RF, microcontrôleurs).',
+        "Génération automatique de jumeaux numériques en C++ à partir de la documentation des SoC, une tâche où les LLM actuels peinent car le code matériel (Verilog, VHDL) est rare dans leurs données d'entraînement.",
+        'Essai de plusieurs approches, du RAG sur bases vectorielles au fine-tuning LoRA/QLoRA.',
+        'Le résultat a été repris par plusieurs divisions de ST (automobile, RF, microcontrôleurs).',
       ],
     },
     location: { en: 'Grenoble, France', fr: 'Grenoble, France' },
