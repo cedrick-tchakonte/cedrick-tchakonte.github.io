@@ -3,6 +3,8 @@ import Head from 'next/head'
 import { Card } from '@/components/Card'
 import { SectionHeading } from '@/components/SectionHeading'
 import { SimpleLayout } from '@/components/SimpleLayout'
+import { IoDocumentTextOutline } from 'react-icons/io5'
+
 import { GitHubIcon } from '@/components/SocialIcons'
 import { projectGroups } from '@/content/projects'
 import siteMetadata from '@/data/siteMetadata'
@@ -41,11 +43,31 @@ export default function Projects() {
                       <Card.Title href={project.href}>{t(project.title)}</Card.Title>
                       {project.context && <Card.Meta className="mt-1">{t(project.context)}</Card.Meta>}
                       <Card.Description>{t(project.description)}</Card.Description>
-                      {project.href && (
-                        <Card.Cta className="mt-4 inline-flex items-center gap-1.5">
-                          <GitHubIcon aria-hidden="true" className="h-4 w-4 fill-current" />
-                          {t({ en: 'Code on GitHub', fr: 'Code sur GitHub' })}
-                        </Card.Cta>
+                      {(project.href || project.report) && (
+                        <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
+                          {project.href && (
+                            <Card.Cta
+                              href={project.href}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1.5"
+                            >
+                              <GitHubIcon aria-hidden="true" className="h-4 w-4 fill-current" />
+                              {t({ en: 'Code on GitHub', fr: 'Code sur GitHub' })}
+                            </Card.Cta>
+                          )}
+                          {project.report && (
+                            <Card.Cta
+                              href={project.report}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1.5"
+                            >
+                              <IoDocumentTextOutline aria-hidden="true" className="h-4 w-4" />
+                              {t({ en: 'Report (PDF)', fr: 'Rapport (PDF)' })}
+                            </Card.Cta>
+                          )}
+                        </div>
                       )}
                     </Card>
                   </li>

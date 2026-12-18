@@ -39,19 +39,21 @@ function CardRoot<T extends React.ElementType = 'div'>({
 
 type CardLinkProps = React.ComponentPropsWithoutRef<typeof LocaleLink>
 
-/** Makes the whole entry clickable; the title underlines on hover. */
+/**
+ * Links the title only. No overlay over the whole entry: one would sit above
+ * the text and stop visitors from selecting it.
+ */
 function CardLink({ children, className, ...props }: CardLinkProps) {
   return (
     <LocaleLink
       data-card-link
       className={clsx(
-        'decoration-accent-500 decoration-2 underline-offset-4 focus-visible:outline-none group-hover:underline',
+        'decoration-accent-500 decoration-2 underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-500',
         className
       )}
       {...props}
     >
-      <span className="absolute inset-0 z-20 group-focus-within:outline group-focus-within:outline-2 group-focus-within:outline-offset-4 group-focus-within:outline-accent-500" />
-      <span className="relative z-10">{children}</span>
+      {children}
     </LocaleLink>
   )
 }

@@ -7,6 +7,8 @@ export interface Project {
   context?: I18n<string>
   /** Public GitHub repository; omitted when the code isn't published. */
   href?: string
+  /** Written report (PDF), when there is one. */
+  report?: string
 }
 
 export interface ProjectGroup {
@@ -39,6 +41,8 @@ export const projectGroups: ProjectGroup[] = [
           fr: "Attaques FGSM ciblées et non ciblées sur DeepLabV3 et FCN (PyTorch, MS-COCO). De petites perturbations, invisibles à l'œil, suffisent à casser la segmentation, et certaines se transfèrent d'une architecture à l'autre.",
         },
         href: 'https://github.com/cedrick-tchakonte/attack_segmentation',
+        report:
+          'https://github.com/cedrick-tchakonte/attack_segmentation/blob/main/DADA_TCHAKONTE_Projet1.pdf',
       },
       {
         title: {
