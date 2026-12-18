@@ -9,6 +9,8 @@ export interface Project {
   href?: string
   /** Written report (PDF), when there is one. */
   report?: string
+  /** Public Kaggle notebook, run with its results. */
+  notebook?: string
 }
 
 export interface ProjectGroup {
@@ -30,6 +32,7 @@ export const projectGroups: ProjectGroup[] = [
           fr: "J'ai réimplémenté des méthodes de distillation issues d'articles (Hinton et al., DeiT, FitNets, Liu et al.) en PyTorch et je les ai comparées sur 8 modèles élèves, en mesurant précision, robustesse, calibration et coût d'inférence. Le meilleur ResNet-18 garde 87 % de la précision du ViT-B/16 sur ImageNet-100 (77,2 % contre 88,3 %) avec 7,7 fois moins de paramètres et 9,7 fois moins de FLOPs.",
         },
         context: { en: 'Technical exercise, Kaggle, 2026', fr: 'Exercice technique, Kaggle, 2026' },
+        notebook: 'https://www.kaggle.com/code/cegeek23/distill-starter',
       },
       {
         title: {

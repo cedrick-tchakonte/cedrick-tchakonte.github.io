@@ -4,6 +4,7 @@ import { Card } from '@/components/Card'
 import { SectionHeading } from '@/components/SectionHeading'
 import { SimpleLayout } from '@/components/SimpleLayout'
 import { IoDocumentTextOutline } from 'react-icons/io5'
+import { SiKaggle } from 'react-icons/si'
 
 import { GitHubIcon } from '@/components/SocialIcons'
 import { projectGroups } from '@/content/projects'
@@ -28,8 +29,8 @@ export default function Projects() {
       <SimpleLayout
         title={t({ en: 'Projects', fr: 'Projets' })}
         intro={t({
-          en: 'Course projects, team projects and things I built on my own, grouped by theme. When the code is public, the title links to it. My internship work is on the experience page.',
-          fr: "Des projets de cours, des projets d'équipe et des choses faites de mon côté, regroupés par thème. Quand le code est public, le titre mène vers le dépôt. Le travail fait en stage est sur la page expérience.",
+          en: 'Course projects, team projects and things I built on my own, grouped by theme. When the code is public, on GitHub or Kaggle, the title links to it. My internship work is on the experience page.',
+          fr: "Des projets de cours, des projets d'équipe et des choses faites de mon côté, regroupés par thème. Quand le code est public, sur GitHub ou Kaggle, le titre y mène. Le travail fait en stage est sur la page expérience.",
         })}
       >
         <div className="space-y-20">
@@ -40,10 +41,10 @@ export default function Projects() {
                 {group.projects.map((project) => (
                   <li key={project.title.en} className="grid">
                     <Card className="h-full">
-                      <Card.Title href={project.href}>{t(project.title)}</Card.Title>
+                      <Card.Title href={project.href ?? project.notebook}>{t(project.title)}</Card.Title>
                       {project.context && <Card.Meta className="mt-1">{t(project.context)}</Card.Meta>}
                       <Card.Description>{t(project.description)}</Card.Description>
-                      {(project.href || project.report) && (
+                      {(project.href || project.notebook || project.report) && (
                         <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
                           {project.href && (
                             <Card.Cta
@@ -54,6 +55,17 @@ export default function Projects() {
                             >
                               <GitHubIcon aria-hidden="true" className="h-4 w-4 fill-current" />
                               {t({ en: 'Code on GitHub', fr: 'Code sur GitHub' })}
+                            </Card.Cta>
+                          )}
+                          {project.notebook && (
+                            <Card.Cta
+                              href={project.notebook}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1.5"
+                            >
+                              <SiKaggle aria-hidden="true" className="h-4 w-4" />
+                              {t({ en: 'Notebook on Kaggle', fr: 'Notebook sur Kaggle' })}
                             </Card.Cta>
                           )}
                           {project.report && (
