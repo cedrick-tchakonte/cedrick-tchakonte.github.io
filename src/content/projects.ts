@@ -7,8 +7,8 @@ export interface Project {
   context?: I18n<string>
   /** Public GitHub repository; omitted when the code isn't published. */
   href?: string
-  /** Written report (PDF), when there is one. */
-  report?: string
+  /** Written reports (PDF), each with a short label. */
+  reports?: { label: I18n<string>; url: string }[]
   /** Public Kaggle notebook, run with its results. */
   notebook?: string
 }
@@ -44,8 +44,12 @@ export const projectGroups: ProjectGroup[] = [
           fr: "Attaques FGSM ciblées et non ciblées sur DeepLabV3 et FCN (PyTorch, MS-COCO). De petites perturbations, invisibles à l'œil, suffisent à casser la segmentation, et certaines se transfèrent d'une architecture à l'autre.",
         },
         href: 'https://github.com/cedrick-tchakonte/attack_segmentation',
-        report:
-          'https://github.com/cedrick-tchakonte/attack_segmentation/blob/main/DADA_TCHAKONTE_Projet1.pdf',
+        reports: [
+          {
+            label: { en: 'Report (PDF)', fr: 'Rapport (PDF)' },
+            url: 'https://github.com/cedrick-tchakonte/attack_segmentation/blob/main/DADA_TCHAKONTE_Projet1.pdf',
+          },
+        ],
       },
       {
         title: {
@@ -79,6 +83,16 @@ export const projectGroups: ProjectGroup[] = [
         },
         context: { en: 'Image recognition course, ENSTA Paris', fr: "Cours de reconnaissance d'images, ENSTA Paris" },
         href: 'https://github.com/cedrick-tchakonte/Reconnaissance_images',
+        reports: [
+          {
+            label: { en: 'Skin detection report (PDF)', fr: 'Rapport détection de peau (PDF)' },
+            url: 'https://github.com/cedrick-tchakonte/Reconnaissance_images/blob/master/Rapports/TP2_Detection_de_peau_bayesien_kmeans.pdf',
+          },
+          {
+            label: { en: 'Feature matching report (PDF)', fr: 'Rapport appariement de points (PDF)' },
+            url: 'https://github.com/cedrick-tchakonte/Reconnaissance_images/blob/master/Rapports/TP1_Detection_appariement_points.pdf',
+          },
+        ],
       },
     ],
   },

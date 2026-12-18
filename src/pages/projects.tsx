@@ -44,7 +44,7 @@ export default function Projects() {
                       <Card.Title href={project.href ?? project.notebook}>{t(project.title)}</Card.Title>
                       {project.context && <Card.Meta className="mt-1">{t(project.context)}</Card.Meta>}
                       <Card.Description>{t(project.description)}</Card.Description>
-                      {(project.href || project.notebook || project.report) && (
+                      {(project.href || project.notebook || project.reports) && (
                         <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
                           {project.href && (
                             <Card.Cta
@@ -68,17 +68,18 @@ export default function Projects() {
                               {t({ en: 'Notebook on Kaggle', fr: 'Notebook sur Kaggle' })}
                             </Card.Cta>
                           )}
-                          {project.report && (
+                          {project.reports?.map((report) => (
                             <Card.Cta
-                              href={project.report}
+                              key={report.url}
+                              href={report.url}
                               target="_blank"
                               rel="noopener noreferrer"
                               className="inline-flex items-center gap-1.5"
                             >
                               <IoDocumentTextOutline aria-hidden="true" className="h-4 w-4" />
-                              {t({ en: 'Report (PDF)', fr: 'Rapport (PDF)' })}
+                              {t(report.label)}
                             </Card.Cta>
-                          )}
+                          ))}
                         </div>
                       )}
                     </Card>
