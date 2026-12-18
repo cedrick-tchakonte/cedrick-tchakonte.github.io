@@ -4,6 +4,11 @@ on:
   push:
     branches: [master]
   workflow_dispatch:
+  # Redeploy once the account's billing lock lifts (GitHub Student pack active on 21 Dec 2026).
+  # GitHub cron is in UTC: 19:00 UTC is 20:00 in Paris. Without a year field it would fire
+  # every 21 December; the job below skips any year other than 2026.
+  schedule:
+    - cron: '0 19 21 12 *'
 
 permissions:
   contents: read
@@ -15,7 +20,23 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Lets the scheduled run through in 2026 only; pushes and manual runs always pass.
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - id: check
+        run: |
+          if [ "$GITHUB_EVENT_NAME" != "schedule" ] || [ "$(date -u +%Y)" = "2026" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+
   build:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
