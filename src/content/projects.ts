@@ -109,6 +109,7 @@ export const projectGroups: ProjectGroup[] = [
           fr: "Top-k, top-p et beam search mis en œuvre pour Qwen2.5 (0,5 milliard de paramètres) et évalués sur une tâche d'implication entre phrases. Le modèle répondait beaucoup trop souvent « oui » ; une question fermée, une explication de la tâche et quelques exemples (few-shot) ont réduit ce biais.",
         },
         context: { en: 'Language Modeling course, IP Paris, 2026, in pairs', fr: 'Cours Language Modeling, IP Paris, 2026, en binôme' },
+        href: 'https://github.com/cedrick-tchakonte/language-modeling-labs/tree/main/06-decoding-answer-bias-qwen',
       },
       {
         title: {
@@ -120,6 +121,7 @@ export const projectGroups: ProjectGroup[] = [
           fr: "BERT fine-tuné sur SST-2 avec le Trainer de Hugging Face sur GPU, en faisant varier le taux d'apprentissage, le nombre d'époques, la quantité de données et la taille de lot. C'est la quantité de données qui a compté le plus.",
         },
         context: { en: 'Language Modeling course, IP Paris, 2026, in pairs', fr: 'Cours Language Modeling, IP Paris, 2026, en binôme' },
+        href: 'https://github.com/cedrick-tchakonte/language-modeling-labs/tree/main/04-bert-sentiment-sst2',
       },
       {
         title: {
@@ -131,6 +133,7 @@ export const projectGroups: ProjectGroup[] = [
           fr: "Le cœur d'un Transformer à encodeur seul reconstruit en PyTorch à partir de l'article d'origine : attention multi-têtes, plongements de position et blocs d'encodeur.",
         },
         context: { en: 'Language Modeling course, IP Paris, 2026, in pairs', fr: 'Cours Language Modeling, IP Paris, 2026, en binôme' },
+        href: 'https://github.com/cedrick-tchakonte/language-modeling-labs/tree/main/05-transformer-encoder',
       },
       {
         title: {
@@ -138,10 +141,11 @@ export const projectGroups: ProjectGroup[] = [
           fr: 'Modèles de langage statistiques et neuronaux',
         },
         description: {
-          en: 'n-gram models (add-k smoothing) against small and large LSTMs (PyTorch) on COGS, measuring perplexity in and out of distribution. All of them degrade when asked to generalize compositionally, the LSTMs included.',
-          fr: "Des modèles n-grammes (lissage add-k) face à de petits et grands LSTM (PyTorch) sur COGS, en mesurant la perplexité dans et hors distribution. Tous se dégradent quand il faut généraliser de façon compositionnelle, LSTM compris.",
+          en: 'n-gram models (add-k smoothing) against small and large LSTMs (PyTorch) on COGS, measuring the mean negative log-likelihood per token (the log of the perplexity) in and out of distribution. All of them degrade when asked to generalize compositionally, the LSTMs included.',
+          fr: "Des modèles n-grammes (lissage add-k) face à de petits et grands LSTM (PyTorch) sur COGS, en mesurant la log-vraisemblance négative moyenne par token (le logarithme de la perplexité) dans et hors distribution. Tous se dégradent quand il faut généraliser de façon compositionnelle, LSTM compris.",
         },
         context: { en: 'Language Modeling course, IP Paris, 2026', fr: 'Cours Language Modeling, IP Paris, 2026' },
+        href: 'https://github.com/cedrick-tchakonte/language-modeling-labs/tree/main/01-ngram-vs-lstm-cogs',
       },
       {
         title: {
@@ -153,11 +157,36 @@ export const projectGroups: ProjectGroup[] = [
           fr: "Un LSTM au niveau caractère (Keras) entraîné sur Les Fleurs du Mal, pour comparer le décodage glouton, l'échantillonnage avec température et top-k, et la recherche en faisceau.",
         },
         context: { en: 'Language Modeling course, IP Paris, 2026', fr: 'Cours Language Modeling, IP Paris, 2026' },
+        href: 'https://github.com/cedrick-tchakonte/language-modeling-labs/tree/main/02-char-lstm-poetry',
+      },
+      {
+        title: {
+          en: 'Neural machine translation with attention',
+          fr: 'Traduction automatique neuronale avec attention',
+        },
+        description: {
+          en: 'A GRU encoder-decoder (PyTorch) that translates English into French, trained with and without attention, with attention maps showing which source words each output word relies on.',
+          fr: "Un encodeur-décodeur GRU (PyTorch) qui traduit de l'anglais vers le français, entraîné avec et sans attention, avec des cartes d'attention qui montrent sur quels mots source s'appuie chaque mot produit.",
+        },
+        context: { en: 'Language Modeling course, IP Paris, 2026', fr: 'Cours Language Modeling, IP Paris, 2026' },
+        href: 'https://github.com/cedrick-tchakonte/language-modeling-labs/tree/main/03-seq2seq-translation',
+      },
+      {
+        title: {
+          en: 'From n-grams to reward models: five NLP labs',
+          fr: "Des n-grammes aux modèles de récompense : cinq TP de NLP",
+        },
+        description: {
+          en: 'Five labs that follow the course: n-gram models with smoothing and interpolation (test perplexity 9.0), text classification and word vectors (PPMI), attention and causal masking in NumPy, pre-training objectives with a classifier on frozen BERT features (68.8% accuracy), and a small reward model with self-consistency voting and a verifier.',
+          fr: "Cinq TP qui suivent le cours : modèles n-grammes avec lissage et interpolation (perplexité de test de 9,0), classification de texte et vecteurs de mots (PPMI), attention et masque causal en NumPy, objectifs de pré-entraînement avec un classifieur sur des représentations BERT figées (68,8 % de précision), et un petit modèle de récompense avec vote par auto-cohérence et vérificateur.",
+        },
+        context: { en: 'NLP and Large Language Models course, IP Paris, 2026', fr: 'Cours NLP and Large Language Models, IP Paris, 2026' },
+        href: 'https://github.com/cedrick-tchakonte/language-modeling-labs/tree/main/nlp-llm-course',
       },
     ],
   },
   {
-    name: { en: 'Learning theory', fr: "Théorie de l'apprentissage" },
+    name: { en: 'Kernel machines', fr: 'Méthodes à noyaux' },
     projects: [
       {
         title: {
@@ -169,6 +198,52 @@ export const projectGroups: ProjectGroup[] = [
           fr: "Un noyau gaussien approché par des random Fourier features, l'erreur d'approximation passant de 0,84 avec 10 features à 0,03 avec 10 000. Puis la double descente reproduite sur MNIST : l'erreur de test culmine quand le nombre de features égale le nombre de points d'entraînement, et la régularisation ridge fait disparaître ce pic.",
         },
         context: { en: 'Kernel Machines course, IP Paris, 2026', fr: 'Cours Kernel Machines, IP Paris, 2026' },
+        href: 'https://github.com/cedrick-tchakonte/kernel-machines-labs/tree/main/03-random-features-double-descent',
+      },
+      {
+        title: {
+          en: 'Domain adaptation from MNIST to USPS with MMD',
+          fr: 'Adaptation de domaine de MNIST vers USPS par MMD',
+        },
+        description: {
+          en: 'A classifier trained on MNIST, with a maximum mean discrepancy (MMD) penalty that aligns its features with unlabeled USPS images. USPS accuracy rises from 77.4% to 82.8% with the unbiased estimator and 83.5% with the biased one, without a single USPS label. The notebook explains why both estimators give almost the same gradients.',
+          fr: "Un classifieur entraîné sur MNIST, avec une pénalité de maximum mean discrepancy (MMD) qui aligne ses représentations sur des images USPS non étiquetées. La précision sur USPS passe de 77,4 % à 82,8 % avec l'estimateur sans biais et à 83,5 % avec l'estimateur biaisé, sans un seul label USPS. Le notebook explique pourquoi les deux estimateurs donnent presque les mêmes gradients.",
+        },
+        context: { en: 'Kernel Machines course, IP Paris, 2026', fr: 'Cours Kernel Machines, IP Paris, 2026' },
+        href: 'https://github.com/cedrick-tchakonte/kernel-machines-labs/tree/main/04-mmd-domain-adaptation',
+      },
+      {
+        title: {
+          en: 'Non-crossing quantile regression with operator-valued kernels',
+          fr: 'Régression quantile sans croisement par noyaux à valeurs opérateurs',
+        },
+        description: {
+          en: 'Several quantiles learned jointly with an operator-valued kernel, plus a penalty that keeps the quantile curves from crossing. Crossing pairs fall from 13.4% to 3.3%.',
+          fr: "Plusieurs quantiles appris ensemble avec un noyau à valeurs opérateurs, plus une pénalité qui empêche les courbes de quantiles de se croiser. Les paires qui se croisent passent de 13,4 % à 3,3 %.",
+        },
+        context: { en: 'Kernel Machines course, IP Paris, 2026', fr: 'Cours Kernel Machines, IP Paris, 2026' },
+        href: 'https://github.com/cedrick-tchakonte/kernel-machines-labs/tree/main/05-non-crossing-quantile-regression',
+      },
+      {
+        title: {
+          en: 'Kernel ridge regression, SVR and quantile regression',
+          fr: 'Régression ridge à noyau, SVR et régression quantile',
+        },
+        description: {
+          en: 'Kernel ridge regression and support vector regression implemented and compared, then quantile regression with the pinball loss. Kernel ridge reaches a test MSE of 0.69 against 2.49 for SVR, which underfits more as its ε-tube widens.',
+          fr: "La régression ridge à noyau et la régression à vecteurs de support implémentées et comparées, puis la régression quantile avec la perte pinball. La ridge à noyau atteint une MSE de test de 0,69, contre 2,49 pour la SVR, qui sous-apprend d'autant plus que son tube ε s'élargit.",
+        },
+        context: { en: 'Kernel Machines course, IP Paris, 2026', fr: 'Cours Kernel Machines, IP Paris, 2026' },
+        href: 'https://github.com/cedrick-tchakonte/kernel-machines-labs/tree/main/02-kernel-regression',
+      },
+      {
+        title: { en: 'Kernel PCA from scratch', fr: 'ACP à noyau de zéro' },
+        description: {
+          en: 'Kernel PCA derived and implemented from scratch, then applied to the moons and circles datasets with several kernels and bandwidths. The implementation matches scikit-learn to within 4e-13.',
+          fr: "L'ACP à noyau démontrée et implémentée de zéro, puis appliquée aux jeux de données moons et circles avec plusieurs noyaux et largeurs de bande. L'implémentation concorde avec scikit-learn à 4e-13 près.",
+        },
+        context: { en: 'Kernel Machines course, IP Paris, 2026', fr: 'Cours Kernel Machines, IP Paris, 2026' },
+        href: 'https://github.com/cedrick-tchakonte/kernel-machines-labs/tree/main/01-kernel-pca',
       },
     ],
   },
