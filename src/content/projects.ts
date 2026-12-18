@@ -28,8 +28,8 @@ export const projectGroups: ProjectGroup[] = [
           fr: 'Distiller un vision transformer dans un ResNet-18',
         },
         description: {
-          en: 'I reimplemented distillation methods from the literature (Hinton et al., DeiT, FitNets, Liu et al.) in PyTorch and compared them on 8 student models, measuring accuracy, robustness, calibration and inference cost. The best ResNet-18 keeps 87% of the ViT-B/16 accuracy on ImageNet-100 (77.2% against 88.3%) with 7.7 times fewer parameters and 9.7 times fewer FLOPs.',
-          fr: "J'ai réimplémenté des méthodes de distillation issues d'articles (Hinton et al., DeiT, FitNets, Liu et al.) en PyTorch et je les ai comparées sur 8 modèles élèves, en mesurant précision, robustesse, calibration et coût d'inférence. Le meilleur ResNet-18 garde 87 % de la précision du ViT-B/16 sur ImageNet-100 (77,2 % contre 88,3 %) avec 7,7 fois moins de paramètres et 9,7 fois moins de FLOPs.",
+          en: 'I reimplemented distillation methods from the literature (Hinton et al., DeiT, FitNets, Liu et al.) in PyTorch and compared them on 8 student models, measuring accuracy, robustness, calibration and inference cost. The best ResNet-18 keeps 88% of the ViT-B/16 accuracy on ImageNet-100 (77.7% against 88.3%) with 7.7 times fewer parameters and 9.7 times fewer FLOPs.',
+          fr: "J'ai réimplémenté des méthodes de distillation issues d'articles (Hinton et al., DeiT, FitNets, Liu et al.) en PyTorch et je les ai comparées sur 8 modèles élèves, en mesurant précision, robustesse, calibration et coût d'inférence. Le meilleur ResNet-18 garde 88 % de la précision du ViT-B/16 sur ImageNet-100 (77,7 % contre 88,3 %) avec 7,7 fois moins de paramètres et 9,7 fois moins de FLOPs.",
         },
         context: { en: 'Technical exercise, Kaggle, 2026', fr: 'Exercice technique, Kaggle, 2026' },
         notebook: 'https://www.kaggle.com/code/cegeek23/distill-starter',
