@@ -15,8 +15,8 @@ export const researchInterests: ResearchInterest[] = [
       fr: "Des modèles qui apprennent à la fois des images, des données 3D et du texte : les modèles vision-langage (VLM), et les modèles vision-langage-action (VLA) qui traduisent ce qu'ils voient et lisent en actions, pour un robot par exemple.",
     },
     basis: {
-      en: 'Multimodal dataset at Stellantis',
-      fr: 'Jeu de données multimodal chez Stellantis',
+      en: 'VLM fine-tuning for document parsing at Objectware, multimodal dataset at Stellantis',
+      fr: 'Fine-tuning de VLM pour le parsing de documents chez Objectware, jeu de données multimodal chez Stellantis',
     },
   },
   {
@@ -68,8 +68,8 @@ export const researchInterests: ResearchInterest[] = [
       fr: "Des réseaux de neurones plus légers et plus rapides à l'inférence : quantification, distillation de connaissances, adaptation légère (LoRA/QLoRA), architectures compactes (ShuffleNet, EfficientNet), et ce que la compression coûte en précision face au modèle d'origine.",
     },
     basis: {
-      en: 'Distilling a ViT into a ResNet-18, LoRA/QLoRA fine-tuning, lightweight models at Stellantis',
-      fr: 'Distillation d\'un ViT dans un ResNet-18, fine-tuning LoRA/QLoRA, modèles légers chez Stellantis',
+      en: 'Distilling a ViT into a ResNet-18, BitNet (1.58-bit LLM) at Objectware, LoRA/QLoRA fine-tuning, lightweight models at Stellantis',
+      fr: 'Distillation d\'un ViT dans un ResNet-18, BitNet (LLM à 1,58 bit) chez Objectware, fine-tuning LoRA/QLoRA, modèles légers chez Stellantis',
     },
   },
   {

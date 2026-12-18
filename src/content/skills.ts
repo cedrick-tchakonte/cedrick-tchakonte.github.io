@@ -70,15 +70,15 @@ export const skills: SkillCategory[] = [
   {
     category: { en: 'Vision and 3D', fr: 'Vision et 3D' },
     items: {
-      en: ['point clouds', 'meshes', '3D CNNs and graph networks', 'segmentation', 'super-resolution', 'feature detection and matching', 'multimodal data'],
-      fr: ['nuages de points', 'maillages', 'CNN 3D et réseaux de graphes', 'segmentation', 'super-résolution', 'détection et appariement de points clés', 'données multimodales'],
+      en: ['vision-language models (Qwen2-VL, LLaVA)', 'hierarchical document parsing', 'point clouds', 'meshes', '3D CNNs and graph networks', 'segmentation', 'super-resolution', 'feature detection and matching', 'multimodal data'],
+      fr: ['modèles vision-langage (Qwen2-VL, LLaVA)', 'parsing hiérarchique de documents', 'nuages de points', 'maillages', 'CNN 3D et réseaux de graphes', 'segmentation', 'super-résolution', 'détection et appariement de points clés', 'données multimodales'],
     },
   },
   {
     category: { en: 'Language models', fr: 'Modèles de langage' },
     items: {
-      en: ['RAG and Graph RAG', 'knowledge graphs', 'vector databases', 'information retrieval', 'LoRA/QLoRA fine-tuning', 'language modeling', 'LangChain'],
-      fr: ['RAG et Graph RAG', 'graphes de connaissances', 'bases vectorielles', "recherche d'information", 'fine-tuning LoRA/QLoRA', 'modélisation du langage', 'LangChain'],
+      en: ['RAG and Graph RAG', 'knowledge graphs', 'vector databases', 'information retrieval', 'LoRA/QLoRA fine-tuning', '1.58-bit LLMs (BitNet)', 'language modeling', 'LangChain'],
+      fr: ['RAG et Graph RAG', 'graphes de connaissances', 'bases vectorielles', "recherche d'information", 'fine-tuning LoRA/QLoRA', 'LLM à 1,58 bit (BitNet)', 'modélisation du langage', 'LangChain'],
     },
   },
   {

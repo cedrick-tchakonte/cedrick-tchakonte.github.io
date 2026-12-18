@@ -75,12 +75,18 @@ export const experiences: ExperienceItem[] = [
     date: { en: 'Sept 2025 - Jan 2026', fr: 'Sept. 2025 - Janv. 2026' },
     description: {
       en: [
-        'Decision-support tools built on LLMs and NLP, for predictive analytics and business automation.',
-        'Fine-tuning of small language models with LoRA and QLoRA on business-specific tasks.',
+        'Hierarchical document parsing with vision-language models (VLMs): rebuilding the structure of multi-page documents (heading levels, sections, nested lists, tables, reading order) from page images, as a tree of parent-child relations between blocks.',
+        'LoRA/QLoRA fine-tuning of Qwen2-VL and LLaVA on annotated corpora (HRDoc, DocHieNet), where the base models read page by page and lose heading-level consistency across the document.',
+        'Evaluated the predicted trees with parent-relation F1 and STEDS (tree edit distance; TEDS for tables), against the base models and a classic OCR + layout-rules pipeline.',
+        'Used the recovered hierarchy to split documents into sections for retrieval (RAG) in LLM-based decision-support tools, instead of fixed-size chunks.',
+        'Benchmarked BitNet b1.58, a language model trained natively with ternary (1.58-bit) weights and run on CPU with bitnet.cpp, as a lightweight backbone for these tools, against 4-bit quantized models.',
       ],
       fr: [
-        "Outils d'aide à la décision fondés sur des LLM et du NLP, pour l'analyse prédictive et l'automatisation en entreprise.",
-        'Fine-tuning de petits modèles de langage avec LoRA et QLoRA sur des tâches métier.',
+        "Parsing hiérarchique de documents par modèles vision-langage (VLM) : reconstruire la structure de documents de plusieurs pages (niveaux de titres, sections, listes imbriquées, tableaux, ordre de lecture) à partir de l'image des pages, sous forme d'arbre de relations parent-enfant entre blocs.",
+        "Fine-tuning LoRA/QLoRA de Qwen2-VL et LLaVA sur des corpus annotés (HRDoc, DocHieNet), là où les modèles de base lisent page par page et perdent la cohérence des niveaux de titres sur l'ensemble du document.",
+        "Évaluation des arbres prédits par le F1 sur les relations parent-enfant et le STEDS (distance d'édition entre arbres ; TEDS pour les tableaux), face aux modèles de base et à une chaîne classique OCR + règles de mise en page.",
+        "Découpage des documents selon cette hiérarchie pour la recherche d'information (RAG) dans des outils d'aide à la décision à base de LLM, à la place de blocs de taille fixe.",
+        'Évaluation de BitNet b1.58, un modèle de langage entraîné nativement avec des poids ternaires (1,58 bit) et exécuté sur CPU avec bitnet.cpp, comme modèle léger pour ces outils, face à des modèles quantifiés en 4 bits.',
       ],
     },
     location: { en: 'Paris, France', fr: 'Paris, France' },

@@ -17,8 +17,8 @@ export const mobilityData: MobilityLocation[] = [
       country: 'France',
       image: '/images/paris.jpg',
       description: {
-        en: 'Where I worked during my studies: at Objectware on LLM-based decision tools, then at RagLogic, at Station F, on a Graph RAG system for financial regulation.',
-        fr: "Là où j'ai travaillé pendant mes études : chez Objectware sur des outils d'aide à la décision à base de LLM, puis chez RagLogic, à Station F, sur un système de Graph RAG pour la réglementation financière.",
+        en: 'Where I worked during my studies: at Objectware on fine-tuning vision-language models for hierarchical document parsing, then at RagLogic, at Station F, on a Graph RAG system for financial regulation.',
+        fr: "Là où j'ai travaillé pendant mes études : chez Objectware sur le fine-tuning de modèles vision-langage pour le parsing hiérarchique de documents, puis chez RagLogic, à Station F, sur un système de Graph RAG pour la réglementation financière.",
       },
       startDate: '2025',
       endDate: '2026',

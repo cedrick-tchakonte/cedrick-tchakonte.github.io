@@ -24,8 +24,8 @@ export const now: NowItem[] = [
   {
     label: { en: 'Before', fr: 'Avant' },
     text: {
-      en: 'At Stellantis I trained 3D models that predict pedestrian-protection criteria from vehicle scans, to cut down on simulations and crash tests. I also worked on language models at STMicroelectronics, Objectware and, until November 2026, RagLogic.',
-      fr: "Chez Stellantis, j'ai entraîné des modèles 3D qui prédisent des critères de protection des piétons à partir de scans de véhicules, pour limiter les simulations et les essais de choc. J'ai aussi travaillé sur les modèles de langage chez STMicroelectronics, Objectware et, jusqu'en novembre 2026, RagLogic.",
+      en: 'At Stellantis I trained 3D models that predict pedestrian-protection criteria from vehicle scans, to cut down on simulations and crash tests. At Objectware I fine-tuned vision-language models (Qwen2-VL, LLaVA) to recover the hierarchical structure of documents from page images, and I worked on language models at STMicroelectronics and, until November 2026, RagLogic.',
+      fr: "Chez Stellantis, j'ai entraîné des modèles 3D qui prédisent des critères de protection des piétons à partir de scans de véhicules, pour limiter les simulations et les essais de choc. Chez Objectware, j'ai fine-tuné des modèles vision-langage (Qwen2-VL, LLaVA) pour retrouver la structure hiérarchique de documents à partir de l'image des pages, et j'ai travaillé sur les modèles de langage chez STMicroelectronics et, jusqu'en novembre 2026, RagLogic.",
     },
   },
 ]
