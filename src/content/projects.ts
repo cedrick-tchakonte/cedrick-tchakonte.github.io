@@ -280,15 +280,6 @@ export const projectGroups: ProjectGroup[] = [
         context: { en: 'Team project', fr: "Projet d'équipe" },
         href: 'https://github.com/cedrick-tchakonte/Syst-me_detection_d_intrusion',
       },
-      {
-        title: { en: 'Desktop chatbot', fr: 'Chatbot de bureau' },
-        description: {
-          en: 'A PyQt5 chatbot that answers simple questions and gives the weather through the OpenWeatherMap API.',
-          fr: "Un chatbot PyQt5 qui répond à des questions simples et donne la météo via l'API OpenWeatherMap.",
-        },
-        context: { en: 'Personal project', fr: 'Projet personnel' },
-        href: 'https://github.com/cedrick-tchakonte/chatbot',
-      },
     ],
   },
 ]
