@@ -33,8 +33,8 @@ interface SiteMetadata {
   contactTitle: I18n<string>
   contactSubtitle: I18n<string>
   analytics: {
-    plausibleDataDomain: string
-    googleAnalyticsId: string
+    /** GoatCounter site code (the "xxx" of xxx.goatcounter.com); empty turns analytics off. */
+    goatcounter: string
   }
   siteNavLinks: NavLink[]
   siteRepo: string
@@ -83,8 +83,7 @@ const siteMetadata: SiteMetadata = {
     fr: "Pour un stage, une thèse ou une question sur l'un de mes projets, le plus simple est de m'écrire. Je réponds en général sous deux jours.",
   },
   analytics: {
-    plausibleDataDomain: 'cedricktchakonte.com', // e.g. tailwind-nextjs-starter-blog.vercel.app
-    googleAnalyticsId: 'G-XXXXXXX', // e.g. UA-000000-2 or G-XXXXXXX
+    goatcounter: '',
   },
   siteNavLinks: [
     { name: { en: 'About', fr: 'À propos' }, href: '/about' },
