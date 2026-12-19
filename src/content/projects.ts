@@ -11,6 +11,8 @@ export interface Project {
   reports?: { label: I18n<string>; url: string }[]
   /** Public Kaggle notebook, run with its results. */
   notebook?: string
+  /** Papers the project studies, linked at their official source (DOI, arXiv). */
+  papers?: { label: I18n<string>; url: string }[]
 }
 
 export interface ProjectGroup {
@@ -199,6 +201,30 @@ export const projectGroups: ProjectGroup[] = [
   {
     name: { en: 'Kernel machines', fr: 'Méthodes à noyaux' },
     projects: [
+      {
+        title: {
+          en: 'Fine-tuning a diffusion model with MMD: a critical analysis of MMD-DDM',
+          fr: "Affiner un modèle de diffusion avec le MMD : analyse critique de MMD-DDM",
+        },
+        description: {
+          en: 'MMD-DDM (Aiello et al., IEEE Access 2024) fine-tunes a diffusion model with a maximum mean discrepancy loss so that it samples well in very few steps. I reproduce it on CIFAR-10 on a Kaggle T4: at 5 DDIM steps, FID falls from 65.8 to 6.85 ± 0.10 over three seeds. The gain shrinks as the metric moves away from the Inception features used by the loss (−99% KID, −90% FID, −85% with CLIP, −79% with DINOv2), and DINOv2 precision even drops. A 2D toy with an exact denoiser isolates the discretization error and shows how a poor feature space misleads the loss.',
+          fr: "MMD-DDM (Aiello et al., IEEE Access 2024) affine un modèle de diffusion avec une perte de maximum mean discrepancy pour qu'il génère de bonnes images en très peu de pas. Je le reproduis sur CIFAR-10 avec un T4 de Kaggle : à 5 pas de DDIM, le FID passe de 65,8 à 6,85 ± 0,10 sur trois graines. Le gain diminue à mesure que la métrique s'éloigne des features d'Inception utilisées par la perte (−99 % en KID, −90 % en FID, −85 % avec CLIP, −79 % avec DINOv2), et la précision mesurée avec DINOv2 baisse même. Un problème jouet en 2D, avec un débruiteur exact, isole l'erreur de discrétisation et montre comment un espace de features pauvre trompe la perte.",
+        },
+        context: {
+          en: 'Kernel Machines course project, IP Paris, 2026-2027, in progress',
+          fr: 'Projet du cours Kernel Machines, IP Paris, 2026-2027, en cours',
+        },
+        papers: [
+          {
+            label: { en: 'Paper (IEEE Access)', fr: 'Article (IEEE Access)' },
+            url: 'https://doi.org/10.1109/ACCESS.2024.3436698',
+          },
+          {
+            label: { en: 'Preprint (arXiv)', fr: 'Prépublication (arXiv)' },
+            url: 'https://arxiv.org/abs/2301.07969',
+          },
+        ],
+      },
       {
         title: {
           en: 'Double descent in random-feature kernel regression',

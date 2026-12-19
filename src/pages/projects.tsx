@@ -3,7 +3,7 @@ import Head from 'next/head'
 import { Card } from '@/components/Card'
 import { SectionHeading } from '@/components/SectionHeading'
 import { SimpleLayout } from '@/components/SimpleLayout'
-import { IoDocumentTextOutline } from 'react-icons/io5'
+import { IoDocumentTextOutline, IoLibraryOutline } from 'react-icons/io5'
 import { SiKaggle } from 'react-icons/si'
 
 import { GitHubIcon } from '@/components/SocialIcons'
@@ -44,7 +44,7 @@ export default function Projects() {
                       <Card.Title href={project.href ?? project.notebook}>{t(project.title)}</Card.Title>
                       {project.context && <Card.Meta className="mt-1">{t(project.context)}</Card.Meta>}
                       <Card.Description>{t(project.description)}</Card.Description>
-                      {(project.href || project.notebook || project.reports) && (
+                      {(project.href || project.notebook || project.reports || project.papers) && (
                         <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
                           {project.href && (
                             <Card.Cta
@@ -78,6 +78,18 @@ export default function Projects() {
                             >
                               <IoDocumentTextOutline aria-hidden="true" className="h-4 w-4" />
                               {t(report.label)}
+                            </Card.Cta>
+                          ))}
+                          {project.papers?.map((paper) => (
+                            <Card.Cta
+                              key={paper.url}
+                              href={paper.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1.5"
+                            >
+                              <IoLibraryOutline aria-hidden="true" className="h-4 w-4" />
+                              {t(paper.label)}
                             </Card.Cta>
                           ))}
                         </div>
