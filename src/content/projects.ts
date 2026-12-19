@@ -81,6 +81,7 @@ export const projectGroups: ProjectGroup[] = [
           fr: "Classifieurs CNN sur MNIST et CIFAR-10, un CNN de super-résolution comparé à l'interpolation linéaire, puis transfert de style et Deep Dream avec un VGG19 pré-entraîné.",
         },
         context: { en: 'Deep learning labs', fr: 'TP de deep learning' },
+        href: 'https://github.com/cedrick-tchakonte/deep-learning-labs',
       },
       {
         title: {
