@@ -1,7 +1,9 @@
+import clsx from 'clsx'
 import Image, { type StaticImageData } from 'next/image'
 
 import { Container } from '@/components/Container'
 import { useT } from '@/i18n'
+import { logoToneClass } from '@/lib/logoTone'
 import objectwareLogo from '@/images/logos/objectware.svg'
 import stellantisLogo from '@/images/logos/stellantis.svg'
 import stMicroLogo from '@/images/logos/stmicroelectronics.png'
@@ -16,7 +18,7 @@ const logos: { name: string; src: string | StaticImageData }[] = [
   { name: 'TAEP, Junior-Entreprise ENSTA', src: taepLogo },
 ]
 
-/** Home page: schools and companies, as one quiet row of logos on white plates. */
+/** Home page: schools and companies, as one quiet row of logos on the page background. */
 const LogoStrip = () => {
   const t = useT()
 
@@ -29,7 +31,7 @@ const LogoStrip = () => {
         {logos.map((logo) => (
           <li
             key={logo.name}
-            className="flex h-16 items-center justify-center rounded-sm border border-primaryText-200 bg-white px-3 dark:border-transparent"
+            className="flex h-16 items-center justify-center rounded-sm border border-primaryText-200 px-3 dark:border-primaryText-800"
           >
             <Image
               src={logo.src}
@@ -38,7 +40,7 @@ const LogoStrip = () => {
               width={160}
               height={48}
               unoptimized
-              className="max-h-9 w-auto max-w-full object-contain"
+              className={clsx('max-h-9 w-auto max-w-full object-contain', logoToneClass(logo.src))}
             />
           </li>
         ))}

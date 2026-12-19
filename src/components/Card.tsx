@@ -2,6 +2,7 @@ import clsx from 'clsx'
 import Image, { type StaticImageData } from 'next/image'
 
 import { LocaleLink } from '@/components/LocaleLink'
+import { logoToneClass } from '@/lib/logoTone'
 
 /*
  * One entry style for the whole site. Entries are not boxed: each one starts
@@ -134,7 +135,7 @@ function CardList({ items, className }: { items: string[]; className?: string })
   )
 }
 
-/** Logo on a small white plate so dark marks stay readable in dark mode. */
+/** Logo on the page background; dark marks are inverted in dark mode (see logoTone). */
 function CardLogo({
   src,
   alt,
@@ -148,7 +149,7 @@ function CardLogo({
     <div
       className={clsx(
         className,
-        'relative z-10 flex h-11 min-w-[2.75rem] flex-none items-center justify-center rounded-sm bg-white px-2'
+        'relative z-10 flex h-11 min-w-[2.75rem] flex-none items-center justify-center'
       )}
     >
       <Image
@@ -157,7 +158,7 @@ function CardLogo({
         width={160}
         height={48}
         unoptimized
-        className="h-7 w-auto max-w-[8rem] object-contain"
+        className={clsx('h-8 w-auto max-w-[8rem] object-contain', logoToneClass(src))}
       />
     </div>
   )

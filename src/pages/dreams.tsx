@@ -6,6 +6,7 @@ import { SectionHeading } from '@/components/SectionHeading'
 import siteMetadata from '@/data/siteMetadata'
 import { useT } from '@/i18n'
 import { goals, labs, vision } from '@/content/dreams'
+import { logoToneClass } from '@/lib/logoTone'
 
 export default function Dreams() {
   const t = useT()
@@ -64,8 +65,8 @@ export default function Dreams() {
                 href={lab.href}
                 className="inline-flex items-center gap-3 font-display font-semibold text-primaryText-900 underline-offset-4 hover:underline hover:decoration-accent-500 dark:text-primaryText-50"
               >
-                <span className="flex h-7 w-7 flex-none items-center justify-center rounded-sm bg-white p-1">
-                  <Image src={lab.logo} alt="" width={20} height={20} unoptimized className="h-5 w-5 object-contain" />
+                <span className="flex h-7 w-7 flex-none items-center justify-center">
+                  <Image src={lab.logo} alt="" width={24} height={24} unoptimized className={`h-6 w-6 object-contain ${logoToneClass(lab.logo)}`} />
                 </span>
                 {lab.name}
               </a>

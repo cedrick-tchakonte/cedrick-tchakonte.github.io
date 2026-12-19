@@ -7,7 +7,7 @@ export interface Project {
   context?: I18n<string>
   /** Public GitHub repository; omitted when the code isn't published. */
   href?: string
-  /** Written reports (PDF), each with a short label. */
+  /** Written reports (PDF served from public/reports), each with a short label. */
   reports?: { label: I18n<string>; url: string }[]
   /** Public Kaggle notebook, run with its results. */
   notebook?: string
@@ -47,7 +47,7 @@ export const projectGroups: ProjectGroup[] = [
         reports: [
           {
             label: { en: 'Report (PDF)', fr: 'Rapport (PDF)' },
-            url: 'https://github.com/cedrick-tchakonte/attack_segmentation/blob/main/DADA_TCHAKONTE_Projet1.pdf',
+            url: '/reports/attaques-adverses-segmentation.pdf',
           },
         ],
       },
@@ -60,6 +60,16 @@ export const projectGroups: ProjectGroup[] = [
           en: 'Segmenting the blood vessels of the retina without deep learning, with derivative operators and vascular and morphological filters. Two approaches compared against the IOSTAR ground truth.',
           fr: "Segmenter les vaisseaux sanguins de la rétine sans deep learning, avec des opérateurs de dérivation et des filtres vasculaires et morphologiques. Deux approches comparées à la vérité terrain IOSTAR.",
         },
+        context: {
+          en: 'Image analysis course, ENSTA Paris, 2024-2025, in pairs',
+          fr: "Cours d'analyse d'images, ENSTA Paris, 2024-2025, en binôme",
+        },
+        reports: [
+          {
+            label: { en: 'Report (PDF)', fr: 'Rapport (PDF)' },
+            url: '/reports/segmentation-vaisseaux-retiniens.pdf',
+          },
+        ],
       },
       {
         title: {
@@ -86,11 +96,11 @@ export const projectGroups: ProjectGroup[] = [
         reports: [
           {
             label: { en: 'Skin detection report (PDF)', fr: 'Rapport détection de peau (PDF)' },
-            url: 'https://github.com/cedrick-tchakonte/Reconnaissance_images/blob/master/Rapports/TP2_Detection_de_peau_bayesien_kmeans.pdf',
+            url: '/reports/tp2-detection-de-peau.pdf',
           },
           {
             label: { en: 'Feature matching report (PDF)', fr: 'Rapport appariement de points (PDF)' },
-            url: 'https://github.com/cedrick-tchakonte/Reconnaissance_images/blob/master/Rapports/TP1_Detection_appariement_points.pdf',
+            url: '/reports/tp1-detection-appariement-points.pdf',
           },
         ],
       },
