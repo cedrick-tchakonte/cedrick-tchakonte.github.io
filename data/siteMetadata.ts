@@ -32,10 +32,6 @@ interface SiteMetadata {
   phoneNumber: string
   contactTitle: I18n<string>
   contactSubtitle: I18n<string>
-  analytics: {
-    /** GoatCounter site code (the "xxx" of xxx.goatcounter.com); empty turns analytics off. */
-    goatcounter: string
-  }
   siteNavLinks: NavLink[]
   siteRepo: string
   experience: {
@@ -81,9 +77,6 @@ const siteMetadata: SiteMetadata = {
   contactSubtitle: {
     en: 'For an internship, a PhD position or a question about one of my projects, the simplest is to write to me. I usually answer within a couple of days.',
     fr: "Pour un stage, une thèse ou une question sur l'un de mes projets, le plus simple est de m'écrire. Je réponds en général sous deux jours.",
-  },
-  analytics: {
-    goatcounter: '',
   },
   siteNavLinks: [
     { name: { en: 'About', fr: 'À propos' }, href: '/about' },

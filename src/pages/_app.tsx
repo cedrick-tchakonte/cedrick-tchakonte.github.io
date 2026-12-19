@@ -3,7 +3,6 @@ import type { AppProps } from 'next/app'
 import Head from 'next/head'
 import { MotionConfig } from 'framer-motion'
 
-import { Analytics } from '@/components/Analytics'
 import { Footer } from '@/components/Footer'
 import { Header } from '@/components/Header'
 import { LanguageProvider, getLocaleFromPath, stripLocale } from '@/i18n'
@@ -61,7 +60,6 @@ export default function App({ Component, pageProps, router }: AppProps) {
           <meta name="twitter:image" content={ogImage} />
         </Head>
       )}
-      <Analytics />
       {/* Every framer-motion animation honours the OS "reduce motion" setting. */}
       <MotionConfig reducedMotion="user">
         <div className="flex min-h-screen w-full flex-col bg-primaryText-50 dark:bg-primaryText-950">
