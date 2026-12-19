@@ -114,6 +114,20 @@ export const projectGroups: ProjectGroup[] = [
     projects: [
       {
         title: {
+          en: 'Five-legged dogs: do small VLMs miss the anomaly, or see it and ignore it?',
+          fr: "Un chien à cinq pattes : les petits VLM ratent-ils l'anomalie, ou la voient-ils sans s'en servir ?",
+        },
+        description: {
+          en: 'Shown a dog with five legs, vision-language models often answer "four": the number they learned from language, not the one in the image (VLMBias, CounterCount). We ask whether Qwen3-VL-2B and Qwen3-VL-4B fail to see the change or see it and still give the usual number, a question earlier work studied for colour and size but not for counting. On the VLMBias counting set we test four preregistered hypotheses: errors follow prior knowledge ("4" rather than "6", binomial test), the model reports the anomaly when asked directly yet ignores it when counting, writing the subject\'s name in the image makes errors worse, and better visual input (background removed, higher resolution) helps more than an instruction to trust the image. Each hypothesis is declared supported, challenged or inconclusive against thresholds fixed in advance, with confidence intervals and a manual check of a sample of outputs.',
+          fr: "Face à un chien à cinq pattes, les modèles vision-langage répondent souvent « quatre » : le nombre appris dans le langage, pas celui de l'image (VLMBias, CounterCount). Nous cherchons si Qwen3-VL-2B et Qwen3-VL-4B ne voient pas la modification, ou la voient et donnent quand même le nombre habituel, une question déjà étudiée pour la couleur et la taille mais pas pour le comptage. Sur les questions de comptage de VLMBias, nous testons quatre hypothèses fixées à l'avance : les erreurs suivent le savoir appris (« 4 » plutôt que « 6 », test binomial), le modèle signale l'anomalie quand on l'interroge directement mais l'ignore pour compter, écrire le nom de l'animal dans l'image aggrave les erreurs, et une meilleure entrée visuelle (fond retiré, résolution plus haute) aide plus qu'une consigne de se fier à l'image. Chaque hypothèse est déclarée confirmée, contredite ou non tranchée selon des seuils fixés à l'avance, avec des intervalles de confiance et une vérification manuelle d'un échantillon de réponses.",
+        },
+        context: {
+          en: 'NLP and Large Language Models course, group project, IP Paris, 2026-2027, in progress',
+          fr: 'Cours NLP and Large Language Models, projet de groupe, IP Paris, 2026-2027, en cours',
+        },
+      },
+      {
+        title: {
           en: 'Decoding strategies and answer bias in a small LLM',
           fr: "Stratégies de décodage et biais de réponse d'un petit LLM",
         },
