@@ -36,6 +36,14 @@ export default function Experience() {
                 location={t(experience.location)}
                 bullets={t(experience.description)}
                 link={experience.link}
+                report={
+                  experience.report
+                    ? {
+                        url: experience.report,
+                        label: t({ en: 'Internship report (PDF)', fr: 'Rapport de stage (PDF)' }),
+                      }
+                    : undefined
+                }
               />
             </li>
           ))}

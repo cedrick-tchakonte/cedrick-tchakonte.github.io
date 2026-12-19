@@ -1,4 +1,5 @@
 import type { StaticImageData } from 'next/image'
+import { IoDocumentTextOutline } from 'react-icons/io5'
 
 import { Card } from '@/components/Card'
 
@@ -13,6 +14,8 @@ export type EntryCardProps = {
   location: string
   bullets: string[]
   link: { url: string; label: string }
+  /** Optional written report (PDF), shown as a link under the bullets. */
+  report?: { url: string; label: string }
 }
 
 /**
@@ -28,6 +31,7 @@ export function EntryCard({
   location,
   bullets,
   link,
+  report,
 }: EntryCardProps) {
   return (
     <Card className="w-full sm:grid sm:grid-cols-[11rem_minmax(0,1fr)] sm:gap-8">
@@ -45,6 +49,19 @@ export function EntryCard({
           <Card.Logo src={logo} alt={logoAlt} />
         </div>
         <Card.List items={bullets} className="mt-4" />
+        {report && (
+          <div className="mt-4">
+            <Card.Cta
+              href={report.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5"
+            >
+              <IoDocumentTextOutline aria-hidden="true" className="h-4 w-4" />
+              {report.label}
+            </Card.Cta>
+          </div>
+        )}
       </div>
     </Card>
   )

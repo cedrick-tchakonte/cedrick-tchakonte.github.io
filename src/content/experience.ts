@@ -12,6 +12,8 @@ export interface ExperienceItem {
   description: I18n<string[]>
   location: I18n<string>
   link: { url: string; label: string }
+  /** Written report (PDF served from public/reports), if there is one. */
+  report?: string
   logo: StaticImageData
 }
 
@@ -114,6 +116,7 @@ export const experiences: ExperienceItem[] = [
     },
     location: { en: 'Grenoble, France', fr: 'Grenoble, France' },
     link: { url: 'https://www.st.com/', label: 'STMicroelectronics' },
+    report: '/reports/rapport-stage-stmicroelectronics.pdf',
     logo: stMicroLogo,
   },
 ]
