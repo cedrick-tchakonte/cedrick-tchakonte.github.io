@@ -2,7 +2,7 @@ import clsx from 'clsx'
 import Image, { type StaticImageData } from 'next/image'
 
 import { LocaleLink } from '@/components/LocaleLink'
-import { logoToneClass } from '@/lib/logoTone'
+import { logoSize, logoToneClass } from '@/lib/logoTone'
 
 /*
  * One entry style for the whole site. Entries are not boxed: each one starts
@@ -149,7 +149,7 @@ function CardLogo({
     <div
       className={clsx(
         className,
-        'relative z-10 flex h-11 min-w-[2.75rem] flex-none items-center justify-center'
+        'relative z-10 flex h-12 min-w-[3rem] flex-none items-center justify-center'
       )}
     >
       <Image
@@ -158,7 +158,8 @@ function CardLogo({
         width={160}
         height={48}
         unoptimized
-        className={clsx('h-8 w-auto max-w-[8rem] object-contain', logoToneClass(src))}
+        style={logoSize(src, { height: 42, maxWidth: 128 })}
+        className={clsx('w-auto object-contain', logoToneClass(src))}
       />
     </div>
   )

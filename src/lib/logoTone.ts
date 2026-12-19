@@ -23,9 +23,41 @@ const DARK_INK = new Set([
 ])
 
 /** Tailwind classes that keep a logo readable in dark mode. */
-export function logoToneClass(src: string | StaticImageData): string {
+function stemOf(src: string | StaticImageData): string {
   const path = typeof src === 'string' ? src : src.src
   // Imported files are served as name.hash.ext, public ones as name.ext.
-  const stem = (path.split('/').pop() ?? '').split('.')[0]
-  return DARK_INK.has(stem) ? 'dark:invert dark:hue-rotate-180' : ''
+  return (path.split('/').pop() ?? '').split('.')[0]
+}
+
+export function logoToneClass(src: string | StaticImageData): string {
+  return DARK_INK.has(stemOf(src)) ? 'dark:invert dark:hue-rotate-180' : ''
+}
+
+/*
+ * Logos range from square marks to wordmarks eight times wider than tall.
+ * At a fixed height the wordmarks look huge and the marks tiny, so the size
+ * follows the aspect ratio instead: the wider the logo, the lower it sits (equal area),
+ * which keeps every logo at a similar visual weight. The files are cropped
+ * to their drawing, so the ratio is the drawing's own.
+ */
+/** Sparse drawings (a small mark over thin text) read smaller than their box. */
+const OPTICAL_SCALE: Record<string, number> = {
+  'deeplearning-ai': 1.35,
+  gdp: 1.12,
+}
+
+export function logoSize(
+  src: string | StaticImageData,
+  { height, maxWidth }: { height: number; maxWidth: number }
+): { width?: number; height: number } {
+  if (typeof src === 'string' || !src.width || !src.height) return { height }
+  const aspect = src.width / src.height
+  const scale = OPTICAL_SCALE[stemOf(src)] ?? 1
+  let h = Math.min(height * 1.12, (scale * height) / Math.sqrt(aspect))
+  let w = h * aspect
+  if (w > maxWidth) {
+    w = maxWidth
+    h = w / aspect
+  }
+  return { width: Math.round(w), height: Math.round(h) }
 }

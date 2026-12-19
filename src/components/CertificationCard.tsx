@@ -1,3 +1,4 @@
+import type { StaticImageData } from 'next/image'
 
 import { Card } from '@/components/Card'
 import { useT } from '@/i18n'
@@ -7,7 +8,7 @@ interface Certification {
   issuer: string
   date: string
   description: string
-  logo?: string
+  logo?: string | StaticImageData
   verificationLink?: string
 }
 

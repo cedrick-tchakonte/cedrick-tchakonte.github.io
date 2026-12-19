@@ -1,9 +1,13 @@
+import type { StaticImageData } from 'next/image'
+
 import type { I18n } from '@/i18n'
+import enstaLogo from '@/images/logos/ensta.png'
+import ipParisLogo from '@/images/logos/ip-paris.png'
 
 export interface EducationBackground {
   degree: I18n<string>
   institution: I18n<string>
-  logo: string
+  logo: StaticImageData
   startDate: I18n<string>
   endDate: I18n<string>
   description: I18n<string>
@@ -20,7 +24,7 @@ export const educationBackground: EducationBackground[] = [
       en: 'Institut Polytechnique de Paris',
       fr: 'Institut Polytechnique de Paris',
     },
-    logo: '/images/logo/ip-paris.png',
+    logo: ipParisLogo,
     startDate: { en: 'September 2026', fr: 'Septembre 2026' },
     endDate: { en: 'December 2027', fr: 'Décembre 2027' },
     description: {
@@ -45,7 +49,7 @@ export const educationBackground: EducationBackground[] = [
       en: 'ENSTA Paris (Institut Polytechnique de Paris)',
       fr: 'ENSTA Paris (Institut Polytechnique de Paris)',
     },
-    logo: '/images/logo/ensta.png',
+    logo: enstaLogo,
     startDate: { en: 'August 2024', fr: 'Août 2024' },
     endDate: { en: 'December 2027', fr: 'Décembre 2027' },
     description: {
