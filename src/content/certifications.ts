@@ -61,7 +61,10 @@ export const certifications: Certification[] = [
     verificationLink: 'https://certification.gestiondeprojet.pm/GdP24AP/GdP24PC-TCJavHuPA.pdf',
   },
   {
-    name: 'Programmation pour tous (Mise en route de Python)',
+    name: {
+      en: 'Programming for Everybody (Getting Started with Python)',
+      fr: 'Programmation pour tous (Mise en route de Python)',
+    },
     issuer: 'Coursera | University of Michigan',
     date: { en: 'February 2023', fr: 'Février 2023' },
     description: {

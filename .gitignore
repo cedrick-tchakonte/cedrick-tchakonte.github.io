@@ -131,3 +131,5 @@ dist
 
 # Personal CV files at the repo root (kept locally, not published)
 /*.pdf
+
+.DS_Store
