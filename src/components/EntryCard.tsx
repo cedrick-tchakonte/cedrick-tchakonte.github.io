@@ -13,7 +13,8 @@ export type EntryCardProps = {
   date: string
   location: string
   bullets: string[]
-  link: { url: string; label: string }
+  /** Organization website; the title is plain text when it is missing. */
+  link?: { url: string; label: string }
   /** Optional written report (PDF), shown as a link under the bullets. */
   report?: { url: string; label: string }
 }
@@ -43,7 +44,7 @@ export function EntryCard({
       <div className="mt-4 min-w-0 sm:mt-0">
         <div className="flex items-start justify-between gap-4">
           <div className="min-w-0">
-            <Card.Title href={link.url}>{title}</Card.Title>
+            <Card.Title href={link?.url}>{title}</Card.Title>
             <Card.Subtitle>{organization}</Card.Subtitle>
           </div>
           <Card.Logo src={logo} alt={logoAlt} />

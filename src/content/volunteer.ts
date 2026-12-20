@@ -10,7 +10,7 @@ export interface VolunteerActivity {
   date: I18n<string>
   description: I18n<string[]>
   location: I18n<string>
-  link: { url: string; label: string }
+  link?: { url: string; label: string }
   logo: StaticImageData
 }
 
@@ -60,7 +60,6 @@ export const volunteerActivities: VolunteerActivity[] = [
       ],
     },
     location: { en: 'Paris, France', fr: 'Paris, France' },
-    link: { url: 'https://www.ryzom-joelettes.fr/', label: "Ryz'Ôm Joëlettes" },
     logo: ryzomLogo,
   },
 ]
