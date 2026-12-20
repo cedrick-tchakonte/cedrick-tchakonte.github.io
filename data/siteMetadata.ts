@@ -83,7 +83,7 @@ const siteMetadata: SiteMetadata = {
     fr: "Pour un stage, une thèse ou une question sur l'un de mes projets, le plus simple est de m'écrire. Je réponds en général sous deux jours.",
   },
   analytics: {
-    goatcounter: '',
+    goatcounter: 'cedrick-tchakonte',
   },
   siteNavLinks: [
     { name: { en: 'About', fr: 'À propos' }, href: '/about' },
